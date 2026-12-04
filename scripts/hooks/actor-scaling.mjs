@@ -60,20 +60,95 @@ export function getDragonEnergyType(actor) {
 }
 
 /**
+ * Build _dragonProfile on an Actor (safe to call in both prepareBaseData and prepareDerivedData).
+ */
+function buildDragonProfile(actor) {
+  const dragonLevel = getDragonLevel(actor);
+  if (dragonLevel <= 0) return null;
+
+  const age = getAgeCategory(dragonLevel);
+  const prog = getProgressionForLevel(dragonLevel);
+  const instinct = getDragonInstinct(actor);
+  const bodyType = getDragonBodyType(actor);
+  const paradigm = getDragonParadigm(actor);
+  const soulDollActive = Boolean(actor.getFlag(MODULE_ID, "soulDoll.active"));
+
+  const unalteredCon = Number(
+    actor._source?.system?.abilities?.con?.value ?? actor.system.abilities?.con?.value ?? 10
+  );
+
+  const profile = computeDragonPhysicalProfile(unalteredCon, {
+    instinct,
+    bodyType,
+    smallButFierce: hasFeature(actor, "small-but-fierce") || hasFeature(actor, "small but fierce"),
+    draconicWanderer: hasFeature(actor, "draconic-wanderer") || hasFeature(actor, "draconic wanderer"),
+    enhancedNaturalWeaponry: hasFeature(actor, "enhanced-natural-weaponry") || hasFeature(actor, "enhanced natural weaponry"),
+    soulDollActive,
+    dragonLevel
+  });
+
+  const abilities = actor.system?.abilities ?? {};
+  const modOf = (k) => abilities[k]?.mod ?? getAbilityMod(abilities[k]?.value ?? 10);
+  const pb = actor.system?.attributes?.prof ?? prog.pb;
+
+  const { dc, mod } = computeDragonDCAndMod({
+    pb,
+    strMod: modOf("str"),
+    dexMod: modOf("dex"),
+    conMod: modOf("con"),
+    chaMod: modOf("cha"),
+    wisMod: modOf("wis"),
+    instinct,
+    highArcanist: paradigm === "arcanist" && dragonLevel >= 20,
+    divineAttunement: hasFeature(actor, "divine-attunement") || hasFeature(actor, "divine attunement")
+  });
+
+  const hoardItems = actor.items
+    .filter((i) => i.getFlag(MODULE_ID, "inHoard") || i.system?.rarity)
+    .map((i) => ({
+      rarity: i.system?.rarity,
+      price: i.system?.price?.value,
+      quantity: i.system?.quantity ?? 1
+    }));
+  const hoard = calculateHoardValue({
+    currency: actor.system?.currency,
+    items: hoardItems
+  });
+
+  return {
+    level: dragonLevel,
+    ageCategory: age.key,
+    ageLabel: age.label,
+    paradigm,
+    instinct,
+    bodyType,
+    energyType: getDragonEnergyType(actor),
+    soulDollActive,
+    physical: profile,
+    dc,
+    mod,
+    breathDice: prog.breathDice + (hasFeature(actor, "enhanced-draconic-energy") ? 4 : 0),
+    breathCone: prog.cone,
+    breathLine: prog.line,
+    hoardTotal: hoard.totalGp
+  };
+}
+
+/**
  * Register libWrapper hooks for Actor and Item data preparation.
  */
 export function registerActorScalingHooks() {
-  const ActorClass = CONFIG.Actor.documentClass;
-  const ItemClass = CONFIG.Item.documentClass;
-
-  // 1. Base Data: Ability Score Caps + Dragonflight Proficiency Bonus
+  // 1. Base Data: Ability Score Caps + Dragonflight Proficiency Bonus + initial _dragonProfile
   libWrapper.register(
     MODULE_ID,
     "CONFIG.Actor.documentClass.prototype.prepareBaseData",
     function (wrapped, ...args) {
       wrapped(...args);
       const dragonLevel = getDragonLevel(this);
-      if (dragonLevel <= 0) return;
+      if (dragonLevel <= 0) {
+        this._dragonProfile = null;
+        return;
+      }
 
       const age = getAgeCategory(dragonLevel);
       const bodyType = getDragonBodyType(this);
@@ -93,6 +168,9 @@ export function registerActorScalingHooks() {
           this.system.attributes.prof = prog.pb;
         }
       }
+
+      // Populate _dragonProfile early so embedded Items/Activities can resolve @dragon.* during prepareDerivedData
+      this._dragonProfile = buildDragonProfile(this);
     },
     "WRAPPER"
   );
@@ -211,55 +289,8 @@ export function registerActorScalingHooks() {
         }
       }
 
-      // Store computed Dragon metadata on actor._dragonProfile for fast access
-      const strMod = this.system.abilities?.str?.mod ?? 0;
-      const dexMod = this.system.abilities?.dex?.mod ?? 0;
-      const conMod = this.system.abilities?.con?.mod ?? 0;
-      const wisMod = this.system.abilities?.wis?.mod ?? 0;
-      const chaMod = this.system.abilities?.cha?.mod ?? 0;
-      const pb = this.system.attributes?.prof ?? prog.pb;
-
-      const { dc, mod } = computeDragonDCAndMod({
-        pb,
-        strMod,
-        dexMod,
-        conMod,
-        chaMod,
-        wisMod,
-        instinct,
-        highArcanist: paradigm === "arcanist" && dragonLevel >= 20,
-        divineAttunement: hasFeature(this, "divine-attunement") || hasFeature(this, "divine attunement")
-      });
-
-      const hoardItems = this.items
-        .filter((i) => i.getFlag(MODULE_ID, "inHoard") || i.system?.rarity)
-        .map((i) => ({
-          rarity: i.system?.rarity,
-          price: i.system?.price?.value,
-          quantity: i.system?.quantity ?? 1
-        }));
-      const hoard = calculateHoardValue({
-        currency: this.system?.currency,
-        items: hoardItems
-      });
-
-      this._dragonProfile = {
-        level: dragonLevel,
-        ageCategory: age.key,
-        ageLabel: age.label,
-        paradigm,
-        instinct,
-        bodyType,
-        energyType: getDragonEnergyType(this),
-        soulDollActive,
-        physical: profile,
-        dc,
-        mod,
-        breathDice: prog.breathDice + (hasFeature(this, "enhanced-draconic-energy") ? 4 : 0),
-        breathCone: prog.cone,
-        breathLine: prog.line,
-        hoardTotal: hoard.totalGp
-      };
+      // Refresh _dragonProfile with final derived ability modifiers
+      this._dragonProfile = buildDragonProfile(this);
     },
     "WRAPPER"
   );
