@@ -1,0 +1,117 @@
+{
+  "id": "dragon-module",
+  "title": "Dragonflight & Monarchia Homebrew",
+  "description": "Foundry VTT automation and compendiums for 2CGaming's Dragonflight (Levels 1-30), Dragon Errata (Soul Dolls, Voice/Wisdoms, Primordial Sources, Downtime), and Shen's Arts, built for dnd5e 5.3.3.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "EndermenderBG"
+    }
+  ],
+  "url": "https://github.com/EndermenderBG/DragonModule-AI-",
+  "manifest": "https://raw.githubusercontent.com/EndermenderBG/DragonModule-AI-/main/module.json",
+  "download": "https://github.com/EndermenderBG/DragonModule-AI-/archive/refs/heads/main.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.3.0",
+          "verified": "5.3.3"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "lib-wrapper",
+        "type": "module",
+        "compatibility": {}
+      }
+    ],
+    "recommends": [
+      {
+        "id": "dae",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "midi-qol",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "dnd5e-spellpoints",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "socketlib",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/dragon-module.css"
+  ],
+  "packs": [
+    {
+      "name": "dragon-classes",
+      "label": "Dragonflight: Classes & Paradigms",
+      "path": "packs/dragon-classes",
+      "type": "Item",
+      "system": "dnd5e"
+    },
+    {
+      "name": "dragon-species",
+      "label": "Dragonflight: Species & Lineages",
+      "path": "packs/dragon-species",
+      "type": "Item",
+      "system": "dnd5e"
+    },
+    {
+      "name": "dragon-features",
+      "label": "Dragonflight: Features, Body Types & Feats",
+      "path": "packs/dragon-features",
+      "type": "Item",
+      "system": "dnd5e"
+    },
+    {
+      "name": "dragon-voice",
+      "label": "Dragonflight: Voice, Wisdoms & Primordial Sources",
+      "path": "packs/dragon-voice",
+      "type": "Item",
+      "system": "dnd5e"
+    },
+    {
+      "name": "dragon-shens-arts",
+      "label": "Shen's Arts (Wulong Arts)",
+      "path": "packs/dragon-shens-arts",
+      "type": "Item",
+      "system": "dnd5e"
+    },
+    {
+      "name": "dragon-items",
+      "label": "Dragonflight: Soul Dolls, Gear & Hoard Items",
+      "path": "packs/dragon-items",
+      "type": "Item",
+      "system": "dnd5e"
+    },
+    {
+      "name": "dragon-spells",
+      "label": "Dragonflight: Epic Spells",
+      "path": "packs/dragon-spells",
+      "type": "Item",
+      "system": "dnd5e"
+    }
+  ]
+}

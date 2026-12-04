@@ -1,0 +1,16 @@
+.dragon-module-card {
+  border-left: 3px solid #9b1c1c;
+  padding: 6px 10px;
+  background: rgba(155, 28, 28, 0.06);
+  border-radius: 4px;
+}
+
+.dragon-module-card h3 {
+  margin: 0 0 4px 0;
+  color: #7f1d1d;
+  font-size: 1.05em;
+}
+
+.dragon-module-card p {
+  margin: 2px 0;
+}

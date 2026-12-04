@@ -1,0 +1,13 @@
+{
+  "name": "dragon-module",
+  "version": "1.0.0",
+  "description": "Foundry VTT v14 / dnd5e 5.3.3 module for 2CGaming's Dragonflight, Dragon Errata, and Shen's Arts.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build:packs": "node tools/build-packs.mjs"
+  },
+  "devDependencies": {
+    "classic-level": "^3.0.0"
+  }
+}
