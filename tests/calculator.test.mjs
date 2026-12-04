@@ -116,12 +116,14 @@ describe("Dragonflight & Errata Rules Calculator", () => {
     assert.equal(isShensArtUsable("destruction", true), false);
     assert.equal(isShensArtUsable("destruction", false), true);
 
-    assert.equal(getPlanOfAttackDice(2), "2d12");
-    assert.equal(getPlanOfAttackDice(6), "4d12");
-    assert.equal(getPlanOfAttackDice(10), "6d12");
-    assert.equal(getPlanOfAttackDice(14), "8d12");
-    assert.equal(getPlanOfAttackDice(20), "10d12");
-    assert.equal(getPlanOfAttackDice(26, true), "30d12");
+    assert.equal(getPlanOfAttackDice(2), "2d10");
+    assert.equal(getPlanOfAttackDice(6), "4d10");
+    assert.equal(getPlanOfAttackDice(10), "6d10");
+    assert.equal(getPlanOfAttackDice(14), "8d10");
+    assert.equal(getPlanOfAttackDice(20), "10d10");
+    assert.equal(getPlanOfAttackDice(26, true), "30d10");
+    assert.equal(getPlanOfAttackDice(6, false, 8), "4d8");
+    assert.equal(getPlanOfAttackDice(10, false, 8), "6d8");
     assert.equal(getTokenDimensionForSize("huge"), 3);
   });
 

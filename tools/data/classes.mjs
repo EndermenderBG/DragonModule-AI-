@@ -38,7 +38,7 @@ export function buildClassesPack() {
 
     // Imperator
     ["imperator-tactical-genius", "Tactical Genius", "Imperator", "<p>Use Intelligence modifier for Deception, Intimidation, and Persuasion. Immediately after taking your action, use your bonus action to Disengage or Hide.</p>"],
-    ["imperator-plan-of-attack", "Plan of Attack", "Imperator", "<p>Bonus action (120 ft.): next weapon hit before your next turn deals +2d12 (4d12 at 6th, 6d12 at 10th, 8d12 at 14th, 10d12 at 20th; up to 40d12 with Deadly Precision).</p>"],
+    ["imperator-plan-of-attack", "Plan of Attack", "Imperator", "<p>Bonus action (120 ft.): next weapon hit before your next turn deals extra damage — <strong>d10s</strong> from you (Imperator) or <strong>d8s</strong> from allies: 2 dice at 2nd, 4 at 6th, 6 at 10th, 8 at 14th, 10 at 20th (up to 40 with Deadly Precision).</p>"],
     ["imperator-draconic-brilliance", "Draconic Brilliance", "Imperator", "<p>6th level: Proficiency in INT saves, advantage on INT checks, proficiency/expertise in 3 INT/WIS/CHA skills.</p>"],
     ["imperator-dragonsworn", "Dragonsworn Servant", "Imperator", "<p>10th level: Attract a loyal Dragonsworn bodyguard (AC 20, 9 + 10/level HP, transfers half your damage taken within 120 ft.).</p>"],
     ["imperator-supernatural-presence", "Supernatural Presence", "Imperator", "<p>16th level: Choose Challenging, Inspiring, Majestic, or Superior Presence as an alternative to Frightful Presence.</p>"],

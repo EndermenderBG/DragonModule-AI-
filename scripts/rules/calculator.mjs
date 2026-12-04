@@ -314,23 +314,34 @@ export function isShensArtUsable(artIdentifier, isDragonForm) {
 }
 
 /**
- * Compute Imperator Plan of Attack bonus damage dice (Dragonflight p. 55 & p. 135).
+ * Compute Imperator Plan of Attack dice count (2..10, or 20..40 with Deadly Precision).
  * @param {number} dragonLevel
  * @param {boolean} [hasDeadlyPrecision]
- * @returns {string}
+ * @returns {number}
  */
-export function getPlanOfAttackDice(dragonLevel, hasDeadlyPrecision = false) {
+export function getPlanOfAttackCount(dragonLevel, hasDeadlyPrecision = false) {
   const lvl = Math.max(1, Number(dragonLevel || 1));
   if (hasDeadlyPrecision || lvl >= 22) {
-    if (lvl >= 30) return "40d12";
-    if (lvl >= 26) return "30d12";
-    if (lvl >= 22) return "20d12";
+    if (lvl >= 30) return 40;
+    if (lvl >= 26) return 30;
+    if (lvl >= 22) return 20;
   }
-  if (lvl >= 20) return "10d12";
-  if (lvl >= 14) return "8d12";
-  if (lvl >= 10) return "6d12";
-  if (lvl >= 6) return "4d12";
-  return "2d12";
+  if (lvl >= 20) return 10;
+  if (lvl >= 14) return 8;
+  if (lvl >= 10) return 6;
+  if (lvl >= 6) return 4;
+  return 2;
+}
+
+/**
+ * Compute Imperator Plan of Attack bonus damage dice (d10 for Imperator, d8 for allies).
+ * @param {number} dragonLevel
+ * @param {boolean} [hasDeadlyPrecision]
+ * @param {number} [dieSize] - 10 for Imperator, 8 for allies
+ * @returns {string}
+ */
+export function getPlanOfAttackDice(dragonLevel, hasDeadlyPrecision = false, dieSize = 10) {
+  return `${getPlanOfAttackCount(dragonLevel, hasDeadlyPrecision)}d${dieSize}`;
 }
 
 /**

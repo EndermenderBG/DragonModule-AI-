@@ -1,5 +1,5 @@
 import { MODULE_ID } from "../rules/constants.mjs";
-import { getDragonLevel, getPlanOfAttackDice, hasFeature } from "../rules/calculator.mjs";
+import { getDragonLevel, getPlanOfAttackCount, hasFeature } from "../rules/calculator.mjs";
 
 const PLAN_EFFECT_NAME = "Plan of Attack (Flaw Exposed)";
 
@@ -19,11 +19,11 @@ export function registerCombatAndFeatureHooks() {
 
     const dragonLevel = getDragonLevel(actor);
     const hasDeadly = hasFeature(actor, "deadly-precision") || hasFeature(actor, "deadly precision");
-    const dice = getPlanOfAttackDice(dragonLevel, hasDeadly);
+    const diceCount = getPlanOfAttackCount(dragonLevel, hasDeadly);
 
     const targets = Array.from(game.user.targets ?? []);
     if (targets.length === 0) {
-      ui.notifications.info(`Plan of Attack (${dice}): Target a token first to mark its defense flaw.`);
+      ui.notifications.info(`Plan of Attack (${diceCount}d10 self / ${diceCount}d8 allies): Target a token first to mark its defense flaw.`);
       return;
     }
 
@@ -42,7 +42,7 @@ export function registerCombatAndFeatureHooks() {
           duration: { rounds: 1 },
           flags: {
             [MODULE_ID]: {
-              planOfAttack: { dice, sourceActorUuid: actor.uuid }
+              planOfAttack: { diceCount, sourceActorUuid: actor.uuid }
             }
           }
         }
@@ -54,15 +54,16 @@ export function registerCombatAndFeatureHooks() {
       content: `<div class="dragon-module-card">
         <h3>Plan of Attack</h3>
         <p><strong>${actor.name}</strong> exposes a flaw in <strong>${targets.map((t) => t.name).join(", ")}</strong>.</p>
-        <p>The next weapon hit before ${actor.name}'s next turn deals <strong>+${dice}</strong> extra damage.</p>
+        <p>Next weapon hit deals <strong>+${diceCount}d10</strong> (Imperator) or <strong>+${diceCount}d8</strong> (Allies) extra damage.</p>
       </div>`
     });
   });
 
   // 2. Apply & consume Plan of Attack bonus damage on weapon damage roll
-  Hooks.on("dnd5e.preRollDamage", (rollConfig, dialogConfig, messageConfig) => {
+  Hooks.on("dnd5e.preRollDamage", (rollConfig) => {
     const activity = rollConfig?.subject;
     const item = activity?.item;
+    const attackerActor = item?.actor;
     if (!item || item.type !== "weapon") return;
 
     const targets = Array.from(game.user.targets ?? []);
@@ -70,11 +71,14 @@ export function registerCombatAndFeatureHooks() {
       const targetActor = token.actor;
       const planEffect = targetActor?.effects.find((e) => e.name === PLAN_EFFECT_NAME);
       const data = planEffect?.getFlag(MODULE_ID, "planOfAttack");
-      if (!data?.dice) continue;
+      if (!data?.diceCount) continue;
+
+      const isImperator = attackerActor?.uuid && attackerActor.uuid === data.sourceActorUuid;
+      const bonusDice = `${data.diceCount}d${isImperator ? 10 : 8}`;
 
       if (Array.isArray(rollConfig.rolls) && rollConfig.rolls[0]?.parts) {
-        rollConfig.rolls[0].parts.push(data.dice);
-        ui.notifications.info(`Plan of Attack triggered on ${targetActor.name}: +${data.dice} damage!`);
+        rollConfig.rolls[0].parts.push(bonusDice);
+        ui.notifications.info(`Plan of Attack triggered on ${targetActor.name}: +${bonusDice} damage!`);
         // Consume the mark asynchronously
         planEffect.delete().catch(() => {});
         break;
