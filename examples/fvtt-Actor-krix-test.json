@@ -109,41 +109,459 @@
   "items": [
     {
       "_id": "KrixDragonClass0",
-      "name": "Dragonaut",
-      "type": "feat",
-      "img": "icons/creatures/abilities/dragon-ice-breath-blue.webp",
+      "name": "Dragon",
+      "type": "class",
+      "img": "icons/creatures/reptiles/dragon-horned-red.webp",
       "system": {
         "description": {
-          "value": "<p>20th level: Deal maximum damage with natural weapons during Primal Fury + Code capstone (Draconic Hunger / Energy Mantle / Invincible).</p>",
+          "value": "<p>The <strong>Dragon</strong> class (Levels 1–20) from 2CGaming's <em>Dragonflight</em>. Hit Dice: 2d12 per level (automated by Dragonflight module). Proficiency Bonus scales from +2 to +8. Unlocks Age Categories Wyrmling (1), Young (7), Adult (13), and Ancient (19).</p>",
           "chat": ""
         },
         "source": {
-          "custom": "Dragonflight / Monarchia",
+          "custom": "Dragonflight Ch. 2",
           "revision": 1,
           "rules": "2024"
         },
-        "uses": {
-          "spent": 0,
-          "recovery": [],
-          "max": ""
+        "identifier": "dragon",
+        "startingEquipment": [],
+        "levels": 8,
+        "hd": {
+          "additional": "",
+          "denomination": "d12",
+          "spent": 0
         },
-        "type": {
-          "value": "class",
-          "subtype": "knight"
-        },
-        "prerequisites": {
-          "items": [],
-          "repeatable": false,
-          "level": null
+        "primaryAbility": {
+          "value": [
+            "con"
+          ],
+          "all": true
         },
         "properties": [],
-        "requirements": "",
-        "identifier": "knight-dragonaut",
-        "activities": {},
-        "advancement": {},
-        "crewed": false,
-        "enchant": {},
-        "levels": 8
+        "spellcasting": {
+          "progression": "none",
+          "preparation": {
+            "formula": ""
+          },
+          "ability": ""
+        },
+        "wealth": "",
+        "advancement": [
+          {
+            "_id": "akl5zjO2kmUfkQGN",
+            "type": "HitPoints",
+            "configuration": {},
+            "value": {}
+          },
+          {
+            "_id": "Ho4FegNdHoNnW9xC",
+            "type": "Trait",
+            "level": 1,
+            "configuration": {
+              "grants": [
+                "saves:con",
+                "saves:wis",
+                "saves:cha"
+              ],
+              "mode": "default",
+              "allowReplacements": false,
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "skills:arc",
+                    "skills:ath",
+                    "skills:dec",
+                    "skills:his",
+                    "skills:ins",
+                    "skills:itm",
+                    "skills:inv",
+                    "skills:nat",
+                    "skills:prc",
+                    "skills:per",
+                    "skills:ste"
+                  ]
+                }
+              ]
+            },
+            "value": {
+              "chosen": []
+            },
+            "title": "Dragon Proficiencies"
+          },
+          {
+            "_id": "eOhSok16MjmUnJD1",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "breath-weapon",
+              "type": "dice",
+              "scale": {
+                "1": {
+                  "number": 2,
+                  "faces": 10
+                },
+                "2": {
+                  "number": 3,
+                  "faces": 10
+                },
+                "3": {
+                  "number": 4,
+                  "faces": 10
+                },
+                "4": {
+                  "number": 5,
+                  "faces": 10
+                },
+                "6": {
+                  "number": 6,
+                  "faces": 10
+                },
+                "7": {
+                  "number": 7,
+                  "faces": 10
+                },
+                "9": {
+                  "number": 8,
+                  "faces": 10
+                },
+                "10": {
+                  "number": 9,
+                  "faces": 10
+                },
+                "12": {
+                  "number": 10,
+                  "faces": 10
+                },
+                "13": {
+                  "number": 11,
+                  "faces": 10
+                },
+                "15": {
+                  "number": 12,
+                  "faces": 10
+                },
+                "16": {
+                  "number": 13,
+                  "faces": 10
+                },
+                "18": {
+                  "number": 14,
+                  "faces": 10
+                },
+                "19": {
+                  "number": 15,
+                  "faces": 10
+                },
+                "20": {
+                  "number": 16,
+                  "faces": 10
+                }
+              }
+            },
+            "value": {},
+            "title": "Breath Weapon"
+          },
+          {
+            "_id": "B0LRo39K2n4u6lDG",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "dragon-proficiency",
+              "type": "number",
+              "scale": {
+                "1": {
+                  "value": 2
+                },
+                "5": {
+                  "value": 3
+                },
+                "8": {
+                  "value": 4
+                },
+                "11": {
+                  "value": 5
+                },
+                "14": {
+                  "value": 6
+                },
+                "17": {
+                  "value": 7
+                },
+                "20": {
+                  "value": 8
+                }
+              }
+            },
+            "value": {},
+            "title": "Dragon Proficiency"
+          },
+          {
+            "_id": "Fe64pF4I4lrfCBl3",
+            "type": "ItemGrant",
+            "level": 1,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.cR37jB9gXLf3slt6",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.fs9qwqRlszdHBBpH",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.09nERQnhAHW2AdPq",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.sRuSCJrk5PqkaRhG",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.QChYnvYMviCmawOK",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-voice.Item.lRdDDj8a8RerthJe",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "1st-Level Dragon Features"
+          },
+          {
+            "_id": "BDJTUKATAANwzuiB",
+            "type": "ItemChoice",
+            "level": 1,
+            "configuration": {
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "allowDrops": true,
+              "type": "feat",
+              "pool": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.xEAnqpcYFQEgpWzA"
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.zimWKqYtKgcROcD3"
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.FVJZ3t0NMvNEYuYl"
+                }
+              ],
+              "restriction": {}
+            },
+            "value": {
+              "added": {},
+              "replaced": {}
+            },
+            "title": "Draconic Instinct"
+          },
+          {
+            "_id": "NH4q8rH43v7YQ4Jy",
+            "type": "ItemChoice",
+            "level": 1,
+            "configuration": {
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "allowDrops": true,
+              "type": "feat",
+              "pool": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.m0dCmbCvuO1u8weE"
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.0VqMFBXq9Lx5utg0"
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.ZfkmfHDtbmjdoOyo"
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.HelrvD8Z3ReCDwtM"
+                }
+              ],
+              "restriction": {}
+            },
+            "value": {
+              "added": {},
+              "replaced": {}
+            },
+            "title": "Dragon Body Type"
+          },
+          {
+            "_id": "C7oF07utBezhshfJ",
+            "type": "Subclass",
+            "level": 2,
+            "configuration": {},
+            "value": {},
+            "title": "Dragon Paradigm"
+          },
+          {
+            "_id": "jzUpPDfx0ADe36l4",
+            "type": "AbilityScoreImprovement",
+            "level": 3,
+            "configuration": {
+              "points": 4,
+              "fixed": {},
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            }
+          },
+          {
+            "_id": "JnGMmMflia0bITwr",
+            "type": "AbilityScoreImprovement",
+            "level": 5,
+            "configuration": {
+              "points": 4,
+              "fixed": {},
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            }
+          },
+          {
+            "_id": "vEPPVjDjknbN9OT0",
+            "type": "AbilityScoreImprovement",
+            "level": 8,
+            "configuration": {
+              "points": 4,
+              "fixed": {},
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            }
+          },
+          {
+            "_id": "E5VMRSiYDsqqB39a",
+            "type": "AbilityScoreImprovement",
+            "level": 11,
+            "configuration": {
+              "points": 4,
+              "fixed": {},
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            }
+          },
+          {
+            "_id": "aXaEhUhqU6DI2ky6",
+            "type": "AbilityScoreImprovement",
+            "level": 15,
+            "configuration": {
+              "points": 4,
+              "fixed": {},
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            }
+          },
+          {
+            "_id": "Ipy7rvWgk26lFPl1",
+            "type": "AbilityScoreImprovement",
+            "level": 18,
+            "configuration": {
+              "points": 4,
+              "fixed": {},
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            }
+          },
+          {
+            "_id": "nOuF2WYCxUKV1EOi",
+            "type": "ItemGrant",
+            "level": 4,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.rYAEqdsaLa7iCnWh",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Multiattack"
+          },
+          {
+            "_id": "6ia9JKJScCuHNiQv",
+            "type": "ItemGrant",
+            "level": 7,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.gPZX5kCk6BH3xjbk",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Age Category: Young"
+          },
+          {
+            "_id": "gSeV2sB0aBMTZQ8D",
+            "type": "ItemGrant",
+            "level": 13,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.6Py1gxL6VfMc3KXA",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.gAEm0VoB17ONYv9W",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Age Category: Adult"
+          },
+          {
+            "_id": "7lBPheLoKVTwG7Fu",
+            "type": "ItemGrant",
+            "level": 19,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-features.Item.eCIf8RZJmekBhWPT",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Age Category: Ancient"
+          }
+        ]
       },
       "effects": [],
       "folder": null,
@@ -152,7 +570,9 @@
         "default": 0
       },
       "flags": {
-        "dragon-module": {}
+        "dragon-module": {
+          "isDragonClass": true
+        }
       },
       "_stats": {
         "compendiumSource": null,

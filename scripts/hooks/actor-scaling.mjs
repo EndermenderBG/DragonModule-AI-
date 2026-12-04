@@ -171,6 +171,27 @@ export function registerActorScalingHooks() {
 
       // Populate _dragonProfile early so embedded Items/Activities can resolve @dragon.* during prepareDerivedData
       this._dragonProfile = buildDragonProfile(this);
+
+      // Set Natural Armor (17/18/19/21 or 13+DEX for Cunning) in prepareBaseData so dnd5e adds ac.bonus (e.g. Cloak of Protection)
+      const ac = this.system.attributes?.ac;
+      if (ac && (ac.calc === "default" || ac.calc === "natural")) {
+        const equippedArmor = this.items.find(
+          (i) => i.type === "equipment" && i.system.equipped && ["light", "medium", "heavy"].includes(i.system.type?.value)
+        );
+        const soulDollActive = Boolean(this.getFlag(MODULE_ID, "soulDoll.active"));
+        if (!equippedArmor && !soulDollActive) {
+          const dexMod = getAbilityMod(this.system.abilities?.dex?.value ?? 10);
+          const natAC = computeNaturalArmor({
+            dragonLevel,
+            dexMod,
+            instinct: this._dragonProfile?.instinct,
+            soulDollActive: false
+          });
+          ac.calc = "natural";
+          ac.flat = natAC;
+          this._dragonBaseNatAC = natAC;
+        }
+      }
     },
     "WRAPPER"
   );
@@ -259,13 +280,15 @@ export function registerActorScalingHooks() {
         const dexMod = this.system.abilities?.dex?.mod ?? 0;
         const strScore = this.system.abilities?.str?.value ?? 10;
         const equippedArmor = this.items.find(
-          (i) => i.type === "equipment" && i.system.equipped && i.system.type?.value === "armor"
+          (i) => i.type === "equipment" && i.system.equipped && ["light", "medium", "heavy", "armor"].includes(i.system.type?.value)
         );
 
         if (!equippedArmor && !soulDollActive && (ac.calc === "default" || ac.calc === "natural")) {
           const natAC = computeNaturalArmor({ dragonLevel, dexMod, instinct, soulDollActive: false });
-          if (natAC > (ac.value ?? 10)) {
-            ac.value = natAC;
+          const baseNatAC = this._dragonBaseNatAC ?? natAC;
+          if (natAC !== baseNatAC) {
+            ac.flat = natAC;
+            ac.value = (ac.value ?? natAC) + (natAC - baseNatAC);
           }
         } else if (equippedArmor) {
           const mailKey = equippedArmor.getFlag(MODULE_ID, "dragonMailType");
