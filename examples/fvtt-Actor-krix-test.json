@@ -1,0 +1,1999 @@
+{
+  "name": "Krix (Test)",
+  "type": "character",
+  "img": "icons/creatures/reptiles/dragon-horned-purple.webp",
+  "system": {
+    "currency": {
+      "pp": 0,
+      "gp": 1438,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "abilities": {
+      "str": {
+        "value": 8,
+        "proficient": 0
+      },
+      "dex": {
+        "value": 25,
+        "proficient": 1
+      },
+      "con": {
+        "value": 23,
+        "proficient": 1
+      },
+      "int": {
+        "value": 24,
+        "proficient": 1
+      },
+      "wis": {
+        "value": 16,
+        "proficient": 1
+      },
+      "cha": {
+        "value": 8,
+        "proficient": 1
+      }
+    },
+    "skills": {
+      "arc": {
+        "value": 2
+      },
+      "dec": {
+        "value": 1,
+        "ability": "int"
+      },
+      "his": {
+        "value": 2
+      },
+      "itm": {
+        "value": 1,
+        "ability": "int"
+      },
+      "inv": {
+        "value": 1
+      },
+      "prc": {
+        "value": 1
+      },
+      "per": {
+        "value": 2,
+        "ability": "int"
+      },
+      "slt": {
+        "value": 1
+      },
+      "ste": {
+        "value": 1
+      }
+    },
+    "tools": {
+      "jeweler": {
+        "value": 2,
+        "ability": "int"
+      },
+      "thief": {
+        "value": 2,
+        "ability": "dex"
+      }
+    },
+    "attributes": {
+      "hp": {
+        "value": 211,
+        "max": 211
+      },
+      "senses": {
+        "special": "Ethereal 60"
+      }
+    },
+    "details": {
+      "race": "KrixAmethystSpec",
+      "originalClass": "KrixDragonClass0"
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [
+          "force",
+          "psychic"
+        ]
+      },
+      "languages": {
+        "value": [
+          "draconic"
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "_id": "KrixDragonClass0",
+      "name": "Dragonaut",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-ice-breath-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>20th level: Deal maximum damage with natural weapons during Primal Fury + Code capstone (Draconic Hunger / Energy Mantle / Invincible).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": "knight"
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "knight-dragonaut",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {},
+        "levels": 8
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "KrixImperatorSub",
+      "name": "Imperator",
+      "type": "subclass",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>Strategists and leaders among dragonkind, wielding prodigious Intelligence for Tactical Genius, Plan of Attack, and Dragonsworn servants.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight Ch. 2",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "imperator",
+        "classIdentifier": "dragon",
+        "spellcasting": {
+          "progression": "none",
+          "preparation": {
+            "formula": ""
+          },
+          "ability": ""
+        },
+        "advancement": [
+          {
+            "_id": "V8T26uEM32vmFXzI",
+            "type": "ItemGrant",
+            "level": 2,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-classes.Item.E4uxvorjOjzJ2b8J",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.dragon-module.dragon-classes.Item.PQxKeB1uXRIoZl5A",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Imperator Level 2 Features"
+          },
+          {
+            "_id": "QP21SCkcxXaRnFhk",
+            "type": "ItemGrant",
+            "level": 6,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-classes.Item.MURFNbaoh02LfNkk",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Imperator Level 6 Features"
+          },
+          {
+            "_id": "tq2j8TaJuj9puVBC",
+            "type": "ItemGrant",
+            "level": 10,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-classes.Item.nGqfLPwWHgvBFDnS",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Imperator Level 10 Features"
+          },
+          {
+            "_id": "sRCKBuzEanXf5DfH",
+            "type": "ItemGrant",
+            "level": 16,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-classes.Item.eKQKcSDkROUQdnFU",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Imperator Level 16 Features"
+          },
+          {
+            "_id": "El65dUfaglL4kzCc",
+            "type": "ItemGrant",
+            "level": 20,
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.dragon-module.dragon-classes.Item.kmhsoW1UbdCBH0Jy",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "title": "Imperator Level 20 Features"
+          }
+        ]
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "paradigm": "imperator"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "KrixAmethystSpec",
+      "name": "Amethyst Dragon",
+      "type": "race",
+      "img": "icons/creatures/reptiles/dragon-horned-red.webp",
+      "system": {
+        "description": {
+          "value": "\n      <p><strong>Family:</strong> Gem Dragon</p>\n      <p><strong>Breath Weapon:</strong> CONE (CON save)</p>\n      <p><strong>Energy Type:</strong> force</p>\n      \n    ",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight Ch. 1",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "amethyst",
+        "advancement": [
+          {
+            "_id": "J2Uk2T37WomMqq2I",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 4,
+              "fixed": {
+                "str": 0,
+                "dex": 0,
+                "con": 0,
+                "int": 0,
+                "wis": 0,
+                "cha": 0
+              },
+              "cap": 2,
+              "locked": []
+            },
+            "value": {
+              "type": "asi"
+            },
+            "title": "Starting Ability Score Increase (+2 to two scores)"
+          },
+          {
+            "_id": "HHy02Jenoy0lc2aG",
+            "type": "Trait",
+            "configuration": {
+              "grants": [
+                "skills:his",
+                "skills:prc"
+              ],
+              "mode": "default",
+              "allowReplacements": false,
+              "choices": []
+            },
+            "value": {
+              "chosen": []
+            },
+            "title": "Species Skill Proficiencies"
+          }
+        ],
+        "movement": {
+          "burrow": null,
+          "climb": null,
+          "fly": 60,
+          "swim": null,
+          "walk": 30,
+          "units": "ft",
+          "hover": false
+        },
+        "senses": {
+          "darkvision": 60,
+          "blindsight": 10,
+          "tremorsense": null,
+          "truesight": null,
+          "units": "ft",
+          "special": ""
+        },
+        "type": {
+          "value": "dragon",
+          "subtype": "Gem",
+          "custom": ""
+        }
+      },
+      "effects": [
+        {
+          "_id": "fbieVm0gGvpLqDFZ",
+          "name": "Amethyst Dragon Immunities",
+          "img": "icons/creatures/reptiles/dragon-horned-red.webp",
+          "origin": "Compendium.dragon-module.dragon-species.Item.hDxxPTH6OEhVCNLK",
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.traits.di.value",
+              "mode": 2,
+              "value": "force"
+            }
+          ]
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "speciesKey": "amethyst",
+          "family": "Gem",
+          "energyType": "force",
+          "breathShape": "cone",
+          "breathSave": "con"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "xEAnqpcYFQEgpWzA",
+      "name": "Draconic Instinct: Cunning",
+      "type": "feat",
+      "img": "icons/creatures/eyes/lizard-single-slit-green.webp",
+      "system": {
+        "description": {
+          "value": "<p>While not wearing armor, your AC is <strong>13 + Dexterity modifier</strong>, and your speed is calculated as though you were one size category larger. Your natural weapons are finesse weapons, you are proficient in Dexterity saving throws, and your Dragon Save DC uses <strong>Dexterity</strong>.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "instinct-cunning",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [
+        {
+          "_id": "2q1i6HFFTd8IVcb1",
+          "name": "Draconic Instinct: Cunning",
+          "img": "icons/creatures/eyes/lizard-single-slit-green.webp",
+          "origin": "Compendium.dragon-module.dragon-features.Item.xEAnqpcYFQEgpWzA",
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.abilities.dex.proficient",
+              "mode": 5,
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "instinct": "cunning"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "m0dCmbCvuO1u8weE",
+      "name": "Body Type: Wyrm",
+      "type": "feat",
+      "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>Dexterous Claws.</strong> Your front claws possess an opposable thumb and flexible joints, allowing you to hold and manipulate objects, structures, and magic items.</p><p><strong>Dragon Errata:</strong> Your natural weapons count as Finesse weapons. If you choose the Cunning option for Draconic Instinct, you add your Dexterity bonus twice to your natural weapon's damage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "body-wyrm",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "bodyType": "wyrm"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "G1tuGeAL7kv8ZViD",
+      "name": "Small but Fierce",
+      "type": "feat",
+      "img": "icons/skills/melee/strike-claw-red.webp",
+      "system": {
+        "description": {
+          "value": "<p>Advantage on attacks vs larger creatures; Reaction to halve damage from larger creature's attack; size no longer increases from Constitution.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "Medium size or smaller",
+        "identifier": "small-but-fierce",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "sRuSCJrk5PqkaRhG",
+      "name": "Age Category: Wyrmling",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>1st-level Dragon. Natural Armor 17, Ability Cap 21, Blindsight 10 ft., Darkvision 60 ft. Age Restricted: cannot advance to 7th level until reaching Young age (6th level + 10,000 gp hoard + 1 year sleep).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "age-wyrmling",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "gPZX5kCk6BH3xjbk",
+      "name": "Age Category: Young",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>7th-level Dragon. +1 to four ability scores by 2, Ability Cap 25, Natural Armor 18, Blindsight 30 ft., Darkvision 120 ft. Age Restricted: cannot advance to 13th level until reaching Adult age (12th level + 80,000 gp hoard + 10 years sleep).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "age-young",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "rYAEqdsaLa7iCnWh",
+      "name": "Multiattack",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>4th Level:</strong> 1 Bite or Tail + 1 Claw.<br><strong>9th Level:</strong> 1 Bite or Tail + 2 Claw.<br><strong>14th Level:</strong> 1 Bite + 2 Claw + 1 Tail.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "multiattack",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "QChYnvYMviCmawOK",
+      "name": "Hoard",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>Your hoard is essential to your growth and health. Track coins, valuables, and magic items (Common 20 gp, Uncommon 250 gp, Rare 2,500 gp, Very Rare 30,000 gp, Legendary 500,000 gp).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "hoard",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "E4uxvorjOjzJ2b8J",
+      "name": "Tactical Genius",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-ice-breath-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>Use Intelligence modifier for Deception, Intimidation, and Persuasion. Immediately after taking your action, use your bonus action to Disengage or Hide.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": "imperator"
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "imperator-tactical-genius",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "PQxKeB1uXRIoZl5A",
+      "name": "Plan of Attack",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-ice-breath-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>Bonus action (120 ft.): next weapon hit before your next turn deals +2d12 (4d12 at 6th, 6d12 at 10th, 8d12 at 14th, 10d12 at 20th; up to 40d12 with Deadly Precision).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": "imperator"
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "imperator-plan-of-attack",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "MURFNbaoh02LfNkk",
+      "name": "Draconic Brilliance",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-ice-breath-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>6th level: Proficiency in INT saves, advantage on INT checks, proficiency/expertise in 3 INT/WIS/CHA skills.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": "imperator"
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "imperator-draconic-brilliance",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "cR37jB9gXLf3slt6",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/creatures/abilities/fangs-teeth-bite-red.webp",
+      "system": {
+        "description": {
+          "value": "<p>Natural Bite weapon. Damage and reach scale automatically with unaltered Constitution, Draconic Instinct (Power), and Enhanced Natural Weaponry.</p>",
+          "chat": ""
+        },
+        "unidentified": {
+          "description": ""
+        },
+        "source": {
+          "custom": "Dragonflight",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "bite",
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "identified": true,
+        "proficient": 1,
+        "mastery": "",
+        "properties": [],
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "range": {
+          "units": "ft",
+          "value": null,
+          "long": null,
+          "reach": 5
+        },
+        "damage": {
+          "base": {
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "1d12 + @mod"
+            },
+            "scaling": {
+              "number": 1
+            },
+            "number": null,
+            "denomination": null,
+            "bonus": ""
+          },
+          "versatile": {
+            "types": [],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "activities": {
+          "uAeRV9YZCpGXjzET": {
+            "_id": "uAeRV9YZCpGXjzET",
+            "type": "attack",
+            "name": "Bite",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": false,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "attack": {
+              "ability": "",
+              "critical": {},
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "attackMode": "oneHanded",
+            "ammunition": "",
+            "attackRollPerTarget": "default",
+            "fumbleThreshold": 1,
+            "damage": {
+              "critical": {},
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "naturalWeapon": "bite"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "fs9qwqRlszdHBBpH",
+      "name": "Claw",
+      "type": "weapon",
+      "img": "icons/creatures/claws/claw-talons-glowing-red.webp",
+      "system": {
+        "description": {
+          "value": "<p>Natural Claw weapon. Damage and reach scale automatically with unaltered Constitution, Draconic Instinct (Power), and Enhanced Natural Weaponry.</p>",
+          "chat": ""
+        },
+        "unidentified": {
+          "description": ""
+        },
+        "source": {
+          "custom": "Dragonflight",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "claw",
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 0,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "identified": true,
+        "proficient": 1,
+        "mastery": "",
+        "properties": [],
+        "type": {
+          "value": "natural",
+          "baseItem": ""
+        },
+        "range": {
+          "units": "ft",
+          "value": null,
+          "long": null,
+          "reach": 5
+        },
+        "damage": {
+          "base": {
+            "types": [
+              "slashing"
+            ],
+            "custom": {
+              "enabled": true,
+              "formula": "1d8 + @mod"
+            },
+            "scaling": {
+              "number": 1
+            },
+            "number": null,
+            "denomination": null,
+            "bonus": ""
+          },
+          "versatile": {
+            "types": [],
+            "custom": {
+              "enabled": false
+            },
+            "scaling": {
+              "number": 1
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "activities": {
+          "Zniatfo9BxdekbUw": {
+            "_id": "Zniatfo9BxdekbUw",
+            "type": "attack",
+            "name": "Claw",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "override": false
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": false,
+              "targets": []
+            },
+            "description": {},
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "attack": {
+              "ability": "",
+              "critical": {},
+              "flat": false,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "attackMode": "oneHanded",
+            "ammunition": "",
+            "attackRollPerTarget": "default",
+            "fumbleThreshold": 1,
+            "damage": {
+              "critical": {},
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "naturalWeapon": "claw"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "lRdDDj8a8RerthJe",
+      "name": "Voice: Breath Weapon",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>Exhale your elemental breath. Damage: <code>(@dragon.breathDice)d10</code> of your energy type. Save DC: <code>@dragon.dc</code>. Recharge 5–6.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "breath-weapon",
+        "activities": {
+          "RW0FHbZ89hYsbu6o": {
+            "_id": "RW0FHbZ89hYsbu6o",
+            "type": "save",
+            "name": "Exhale Breath Weapon",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": false,
+              "targets": [
+                {
+                  "type": "activityUses",
+                  "value": "1",
+                  "scaling": {}
+                }
+              ]
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false,
+              "special": ""
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft",
+                "type": "cone",
+                "size": "@dragon.breathCone",
+                "count": ""
+              },
+              "affects": {
+                "choice": false,
+                "type": "creature",
+                "count": "",
+                "special": ""
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "max": "1",
+              "recovery": [
+                {
+                  "period": "recharge",
+                  "formula": "5",
+                  "type": "recoverAll"
+                }
+              ]
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              },
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false,
+              "identifier": ""
+            },
+            "damage": {
+              "onSave": "half",
+              "critical": {
+                "allow": false
+              },
+              "parts": [
+                {
+                  "custom": {
+                    "enabled": true,
+                    "formula": "(@dragon.breathDice)d10"
+                  },
+                  "number": null,
+                  "denomination": null,
+                  "bonus": "",
+                  "types": [
+                    "fire"
+                  ],
+                  "scaling": {
+                    "number": 1
+                  }
+                }
+              ]
+            },
+            "save": {
+              "ability": [
+                "dex"
+              ],
+              "dc": {
+                "calculation": "formula",
+                "formula": "@dragon.dc"
+              }
+            },
+            "friendlySave": "default"
+          }
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "9vnqTll61APaSbEb",
+      "name": "Psionic Boon: Mental Fortress",
+      "type": "feat",
+      "img": "icons/creatures/abilities/dragon-fire-breath-orange.webp",
+      "system": {
+        "description": {
+          "value": "<p>You add psychic damage to your energy type(s).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "race",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "boon-mental-fortress",
+        "activities": {},
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {}
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "oHqvDMX7LBBUkQt4",
+      "name": "Soul Doll (Uncommon)",
+      "type": "equipment",
+      "img": "icons/commodities/treasure/figurine-idol-gold.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Requires Attunement (Immortal/Dragon)</em></p><p>Transforms you into a humanoid shape. Loses dragon body features (claws, tails, wings, horns, fangs) while keeping Breath Weapon (Voice) and Spellcasting. Grants Paradigm proficiencies and Extra Attack.</p><p><strong>Stress Threshold:</strong> 60<br>Recovery: 1 day.</p>",
+          "chat": ""
+        },
+        "unidentified": {
+          "description": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identifier": "soul-doll-uncommon",
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "rarity": "uncommon",
+        "attunement": "required",
+        "attuned": true,
+        "equipped": true,
+        "identified": true,
+        "proficient": 1,
+        "properties": [],
+        "type": {
+          "value": "trinket",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "strength": 0,
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "activities": {
+          "aChXu9R6BqRJ1Ya7": {
+            "_id": "aChXu9R6BqRJ1Ya7",
+            "type": "utility",
+            "name": "Toggle Soul Doll Form",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": false,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false,
+              "special": ""
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              },
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false,
+              "identifier": ""
+            }
+          }
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "isSoulDollItem": true,
+          "soulDollRarity": "uncommon"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "KG7m3kBG62tl4NmF",
+      "name": "Void Perception (Level 1)",
+      "type": "feat",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-teal.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Usable in Dragon form and Soul Doll form.</em></p><p>Gain Blindsight 40 ft. (if less) and proficiency in Perception.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "void-perception-lvl1",
+        "activities": {
+          "l5krdfPcwRafmLud": {
+            "_id": "l5krdfPcwRafmLud",
+            "type": "utility",
+            "name": "Use Void Perception (Lvl 1)",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "special",
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": false,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false,
+              "special": ""
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              },
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false,
+              "identifier": ""
+            }
+          }
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "shensArtKey": "void-perception",
+          "shensArtLevel": 1,
+          "dragonFormUsable": true
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    },
+    {
+      "_id": "31ritlZPajs2Cnq7",
+      "name": "Empty Vessel (Level 1)",
+      "type": "feat",
+      "img": "icons/skills/melee/unarmed-punch-fist-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p><em>Humanoid body only — suppressed while in Dragon form.</em></p><p>Once per long rest, halve damage from any physical source (stacks with resistance).</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Dragonflight / Monarchia",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "items": [],
+          "repeatable": false,
+          "level": null
+        },
+        "properties": [],
+        "requirements": "",
+        "identifier": "empty-vessel-lvl1",
+        "activities": {
+          "G94nLFcho9elqK2B": {
+            "_id": "G94nLFcho9elqK2B",
+            "type": "utility",
+            "name": "Use Empty Vessel (Lvl 1)",
+            "img": "",
+            "sort": 0,
+            "activation": {
+              "type": "special",
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": false,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false,
+              "special": ""
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "ft"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              },
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false,
+              "identifier": ""
+            }
+          }
+        },
+        "advancement": {},
+        "crewed": false,
+        "enchant": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dragon-module": {
+          "shensArtKey": "empty-vessel",
+          "shensArtLevel": 1,
+          "dragonFormUsable": false
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1700000000000,
+        "modifiedTime": 1700000000000,
+        "lastModifiedBy": "dragonmodule0000"
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "dragon-module": {
+      "energyType": "force"
+    }
+  }
+}
