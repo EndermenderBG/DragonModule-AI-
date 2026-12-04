@@ -1,3 +1,5 @@
-2026/12/04-17:53:18.878 44c8 Recovering log #6
-2026/12/04-17:53:18.884 44c8 Delete type=0 #6
-2026/12/04-17:53:18.884 44c8 Delete type=3 #4
+2026/12/04-19:12:34.606 8fd0 Recovering log #3
+2026/12/04-19:12:34.606 8fd0 Level-0 table #5: started
+2026/12/04-19:12:34.607 8fd0 Level-0 table #5: 15304 bytes OK
+2026/12/04-19:12:34.609 8fd0 Delete type=0 #3
+2026/12/04-19:12:34.609 8fd0 Delete type=3 #2

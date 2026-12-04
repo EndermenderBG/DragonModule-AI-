@@ -9,7 +9,9 @@ import {
   getAgeCategory,
   getArcanistMaxSpellPoints,
   getDragonLevel,
+  getPlanOfAttackDice,
   getProgressionForLevel,
+  getTokenDimensionForSize,
   isShensArtUsable
 } from "../scripts/rules/calculator.mjs";
 
@@ -107,12 +109,20 @@ describe("Dragonflight & Errata Rules Calculator", () => {
     assert.equal(computeNaturalArmor({ dragonLevel: 13, dexMod: 2, instinct: "power", soulDollActive: true }), 12);
   });
 
-  it("enforces Shen's Arts Dragon vs Soul Doll form gating", () => {
+  it("allows Shen's Arts in Dragon form except unarmed-only Destruction, and computes Plan of Attack dice", () => {
     assert.equal(isShensArtUsable("void-perception", true), true);
     assert.equal(isShensArtUsable("dantian-breathing", true), true);
-    assert.equal(isShensArtUsable("empty-vessel", true), false);
+    assert.equal(isShensArtUsable("empty-vessel", true), true);
     assert.equal(isShensArtUsable("destruction", true), false);
-    assert.equal(isShensArtUsable("empty-vessel", false), true);
+    assert.equal(isShensArtUsable("destruction", false), true);
+
+    assert.equal(getPlanOfAttackDice(2), "2d12");
+    assert.equal(getPlanOfAttackDice(6), "4d12");
+    assert.equal(getPlanOfAttackDice(10), "6d12");
+    assert.equal(getPlanOfAttackDice(14), "8d12");
+    assert.equal(getPlanOfAttackDice(20), "10d12");
+    assert.equal(getPlanOfAttackDice(26, true), "30d12");
+    assert.equal(getTokenDimensionForSize("huge"), 3);
   });
 
   it("computes Arcanist Spell Points and Hoard Value", () => {

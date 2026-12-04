@@ -179,9 +179,43 @@ export function buildShensArtsPack() {
 
   for (const art of arts) {
     for (const [lvl, text] of art.levels) {
-      const formNote = art.dragonUsable
-        ? "<p><em>Usable in Dragon form and Soul Doll form.</em></p>"
-        : "<p><em>Humanoid body only — suppressed while in Dragon form.</em></p>";
+      const formNote =
+        art.key === "destruction"
+          ? "<p><em>Requires humanoid unarmed strikes (usable in Soul Doll form).</em></p>"
+          : "<p><em>Usable in both Dragon and Soul Doll forms.</em></p>";
+
+      const effects = [];
+      const itemUuid = `Compendium.dragon-module.${ARTS_PACK}.Item.${makeId(`${ARTS_PACK}:${art.key}-lvl${lvl}`)}`;
+      if (art.key === "void-perception") {
+        const changes = [];
+        if (lvl === 1) {
+          changes.push({ key: "system.attributes.senses.ranges.blindsight", mode: 4, value: "40" });
+          changes.push({ key: "system.skills.prc.value", mode: 4, value: "1" });
+        } else if (lvl === 2) {
+          changes.push({ key: "system.attributes.senses.ranges.blindsight", mode: 4, value: "100" });
+          changes.push({ key: "system.skills.prc.value", mode: 4, value: "2" });
+        } else if (lvl === 3) {
+          changes.push({ key: "system.attributes.senses.ranges.truesight", mode: 4, value: "30" });
+        }
+        effects.push({
+          _id: makeId(`${ARTS_PACK}:${art.key}-lvl${lvl}:ef`),
+          name: `${art.name} (Level ${lvl})`,
+          img: "icons/magic/perception/eye-ringed-glow-angry-teal.webp",
+          origin: itemUuid,
+          disabled: false,
+          changes
+        });
+      } else if (art.key === "dantian-breathing" && lvl === 3) {
+        effects.push({
+          _id: makeId(`${ARTS_PACK}:${art.key}-lvl${lvl}:ef`),
+          name: "Dantian Breathing (Poison Immunity)",
+          img: "icons/magic/air/wind-tornado-funnel-blue.webp",
+          origin: itemUuid,
+          disabled: false,
+          changes: [{ key: "system.traits.di.value", mode: 2, value: "poison" }]
+        });
+      }
+
       items.push(
         makeFeatItem({
           pack: ARTS_PACK,
@@ -197,10 +231,11 @@ export function buildShensArtsPack() {
             name: `Use ${art.name} (Lvl ${lvl})`,
             activation: art.key === "heat-haze" ? "reaction" : art.key === "heaven-crossing-step" ? "bonus" : "special"
           }),
+          effects,
           flags: {
             shensArtKey: art.key,
             shensArtLevel: lvl,
-            dragonFormUsable: art.dragonUsable
+            dragonFormUsable: art.key !== "destruction"
           }
         })
       );

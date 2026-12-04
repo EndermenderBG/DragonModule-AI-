@@ -9,6 +9,7 @@ import {
   getAgeCategory,
   getDragonLevel,
   getDragonParadigm,
+  getPlanOfAttackDice,
   getProgressionForLevel,
   hasFeature
 } from "../rules/calculator.mjs";
@@ -115,6 +116,12 @@ function buildDragonProfile(actor) {
     items: hoardItems
   });
 
+  const soulDollExtraAttacks = dragonLevel >= 14 ? 3 : dragonLevel >= 9 ? 2 : dragonLevel >= 4 ? 1 : 0;
+  const planOfAttackDice = getPlanOfAttackDice(
+    dragonLevel,
+    hasFeature(actor, "deadly-precision") || hasFeature(actor, "deadly precision")
+  );
+
   return {
     level: dragonLevel,
     ageCategory: age.key,
@@ -124,6 +131,8 @@ function buildDragonProfile(actor) {
     bodyType,
     energyType: getDragonEnergyType(actor),
     soulDollActive,
+    soulDollExtraAttacks,
+    planOfAttackDice,
     physical: profile,
     dc,
     mod,
@@ -335,6 +344,8 @@ export function registerActorScalingHooks() {
           breathLine: this._dragonProfile.breathLine,
           energyType: this._dragonProfile.energyType,
           soulDollActive: this._dragonProfile.soulDollActive ? 1 : 0,
+          soulDollExtraAttacks: this._dragonProfile.soulDollExtraAttacks,
+          planOfAttackDice: this._dragonProfile.planOfAttackDice,
           hoardTotal: this._dragonProfile.hoardTotal
         };
       }

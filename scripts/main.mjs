@@ -11,7 +11,8 @@ import {
 import { registerSettings } from "./settings.mjs";
 import { registerActorScalingHooks } from "./hooks/actor-scaling.mjs";
 import { registerHitPointsHooks } from "./hooks/hit-points.mjs";
-import { registerSoulDollAndShensArtsHooks, toggleSoulDoll } from "./hooks/soul-doll.mjs";
+import { registerSoulDollAndShensArtsHooks, setSoulDollTokenImage, toggleSoulDoll } from "./hooks/soul-doll.mjs";
+import { registerCombatAndFeatureHooks } from "./hooks/combat-and-features.mjs";
 import {
   configureSpellPointsSettingsForArcanist,
   registerVoiceAndSpellPointsHooks,
@@ -25,10 +26,12 @@ Hooks.once("init", () => {
   registerHitPointsHooks();
   registerSoulDollAndShensArtsHooks();
   registerVoiceAndSpellPointsHooks();
+  registerCombatAndFeatureHooks();
 
   game.dragonModule = {
     MODULE_ID,
     toggleSoulDoll,
+    setSoulDollTokenImage,
     syncArcanistSpellPoints,
     configureSpellPointsSettingsForArcanist,
     getDragonLevel,

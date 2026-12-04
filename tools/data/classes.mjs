@@ -1,4 +1,4 @@
-import { baseStats, makeFeatItem, makeId } from "../lib/item-factory.mjs";
+import { baseStats, makeFeatItem, makeId, makeUtilityActivity } from "../lib/item-factory.mjs";
 
 const PACK = "dragon-classes";
 const FEAT_PACK = "dragon-features";
@@ -47,6 +47,41 @@ export function buildClassesPack() {
   ];
 
   for (const [key, name, paradigm, desc] of paradigmFeatures) {
+    const activities =
+      key === "imperator-plan-of-attack"
+        ? makeUtilityActivity({
+            idSeed: `${PACK}:${key}:act`,
+            name: "Expose Flaw (Plan of Attack)",
+            activation: "bonus"
+          })
+        : key === "knight-primal-fury"
+          ? makeUtilityActivity({
+              idSeed: `${PACK}:${key}:act`,
+              name: "Enter Primal Fury",
+              activation: "bonus",
+              usesMax: "1",
+              recoveryPeriod: "sr"
+            })
+          : {};
+
+    const effects =
+      key === "knight-primal-fury"
+        ? [
+            {
+              _id: makeId(`${PACK}:${key}:ef`),
+              name: "Primal Fury",
+              img: "icons/creatures/abilities/dragon-strike-red.webp",
+              origin: `Compendium.dragon-module.${PACK}.Item.${makeId(`${PACK}:${key}`)}`,
+              disabled: true,
+              duration: { rounds: 10 },
+              changes: [
+                { key: "system.bonuses.mwak.damage", mode: 2, value: "+@prof" },
+                { key: "flags.midi-qol.advantage.attack.mwak", mode: 5, value: "1" }
+              ]
+            }
+          ]
+        : [];
+
     items.push(
       makeFeatItem({
         pack: PACK,
@@ -55,7 +90,9 @@ export function buildClassesPack() {
         description: desc,
         img: "icons/creatures/abilities/dragon-ice-breath-blue.webp",
         typeValue: "class",
-        subtype: paradigm.toLowerCase()
+        subtype: paradigm.toLowerCase(),
+        activities,
+        effects
       })
     );
   }

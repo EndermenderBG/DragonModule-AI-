@@ -28,6 +28,7 @@ describe("LevelDB Compendium Packs", () => {
       for await (const [key, val] of db.iterator()) {
         assert.match(key, /^!items![A-Za-z0-9]{16}$/);
         assert.equal(key, `!items!${val._id}`);
+        assert.ok(val.img && val.img.length > 0, `${val.name} in ${pack} should have a non-empty img`);
         allUuids.add(`Compendium.dragon-module.${pack}.Item.${val._id}`);
         docsByPack[pack].push(val);
       }

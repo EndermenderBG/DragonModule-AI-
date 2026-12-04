@@ -232,13 +232,21 @@ export const MAGIC_ITEM_HOARD_GP = {
 };
 
 /**
- * Shen's Arts (Wulong Arts) form compatibility
- * Only Void Perception and Dantian Breathing are usable in Dragon form.
+ * Shen's Arts (Wulong Arts)
+ * All arts are usable in both forms except Destruction (which requires humanoid unarmed strikes).
  */
-export const SHENS_ARTS_USABLE_IN_DRAGON_FORM = new Set([
-  "void-perception",
-  "dantian-breathing"
+export const SHENS_ARTS_HUMANOID_UNARMED_ONLY = new Set([
+  "destruction"
 ]);
+
+export const SIZE_TO_TOKEN_DIM = {
+  tiny: 0.5,
+  sm: 1,
+  med: 1,
+  lg: 2,
+  huge: 3,
+  grg: 4
+};
 
 export const SHENS_ARTS_KEYS = [
   "void-perception",

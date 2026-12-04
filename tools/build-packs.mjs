@@ -6,15 +6,16 @@ import { buildSpeciesPack } from "./data/species.mjs";
 import { buildFeaturesPack } from "./data/features.mjs";
 import { buildShensArtsPack, buildVoicePack } from "./data/voice-and-arts.mjs";
 import { buildItemsPack, buildSpellsPack } from "./data/items-and-spells.mjs";
+import { assignDiverseIcons } from "./lib/icons.mjs";
 
 const PACKS = [
-  { name: "dragon-classes", build: buildClassesPack },
-  { name: "dragon-species", build: buildSpeciesPack },
-  { name: "dragon-features", build: buildFeaturesPack },
-  { name: "dragon-voice", build: buildVoicePack },
-  { name: "dragon-shens-arts", build: buildShensArtsPack },
-  { name: "dragon-items", build: buildItemsPack },
-  { name: "dragon-spells", build: buildSpellsPack }
+  { name: "dragon-classes", build: () => assignDiverseIcons(buildClassesPack(), "class") },
+  { name: "dragon-species", build: () => assignDiverseIcons(buildSpeciesPack(), "species") },
+  { name: "dragon-features", build: () => assignDiverseIcons(buildFeaturesPack(), "feat") },
+  { name: "dragon-voice", build: () => assignDiverseIcons(buildVoicePack(), "feat") },
+  { name: "dragon-shens-arts", build: () => assignDiverseIcons(buildShensArtsPack(), "feat") },
+  { name: "dragon-items", build: () => assignDiverseIcons(buildItemsPack(), "equipment") },
+  { name: "dragon-spells", build: () => assignDiverseIcons(buildSpellsPack(), "spell") }
 ];
 
 async function writePack(packName, docs) {

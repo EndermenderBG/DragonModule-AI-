@@ -1,5 +1,5 @@
 import { MODULE_ID, SOUL_DOLL_RARITIES } from "../rules/constants.mjs";
-import { getDragonParadigm, isShensArtUsable } from "../rules/calculator.mjs";
+import { getDragonParadigm, getTokenDimensionForSize, isShensArtUsable } from "../rules/calculator.mjs";
 
 const SOUL_DOLL_EFFECT_NAME = "Soul Doll Form";
 
@@ -33,11 +33,41 @@ function buildSoulDollChanges(paradigm) {
 }
 
 /**
- * Toggle Soul Doll transformation on a Dragon actor.
+ * Update actor prototypeToken and all active canvas TokenDocuments.
+ */
+async function syncActorAndMapTokens(actor, { width, height, textureSrc }) {
+  const protoUpdate = { width, height };
+  if (textureSrc) protoUpdate["texture.src"] = textureSrc;
+  await actor.update({ prototypeToken: protoUpdate });
+
+  const activeTokens = actor.getActiveTokens(false, true);
+  for (const tokenDoc of activeTokens) {
+    const tUpdate = { width, height };
+    if (textureSrc) tUpdate["texture.src"] = textureSrc;
+    await tokenDoc.update(tUpdate);
+  }
+}
+
+/**
+ * Set or update the humanoid token image used by Soul Doll transformation.
+ * @param {Actor} actor
+ * @param {string} imgPath
+ */
+export async function setSoulDollTokenImage(actor, imgPath) {
+  if (!actor || !imgPath) return;
+  await actor.setFlag(MODULE_ID, "soulDoll.humanoidTokenImg", imgPath);
+  if (actor.getFlag(MODULE_ID, "soulDoll.active")) {
+    await syncActorAndMapTokens(actor, { width: 1, height: 1, textureSrc: imgPath });
+  }
+}
+
+/**
+ * Toggle Soul Doll transformation on a Dragon actor (including map token swap).
  * @param {Actor} actor
  * @param {Item|null} soulDollItem
  * @param {object} [opts]
  * @param {string} [opts.reason]
+ * @param {string} [opts.humanoidTokenImg]
  */
 export async function toggleSoulDoll(actor, soulDollItem = null, opts = {}) {
   if (!actor) return;
@@ -53,12 +83,33 @@ export async function toggleSoulDoll(actor, soulDollItem = null, opts = {}) {
     const spec = SOUL_DOLL_RARITIES[rarityKey] ?? SOUL_DOLL_RARITIES.uncommon;
     const paradigm = getDragonParadigm(actor);
 
+    // Backup Dragon token appearance & dimensions
+    const dragonTokenBackup = current.dragonTokenBackup ?? {
+      src: actor.prototypeToken?.texture?.src || actor.img,
+      width: actor.prototypeToken?.width ?? 1,
+      height: actor.prototypeToken?.height ?? 1
+    };
+
+    const humanoidTokenImg =
+      opts.humanoidTokenImg ||
+      item?.getFlag(MODULE_ID, "humanoidTokenImg") ||
+      current.humanoidTokenImg ||
+      null;
+
     await actor.setFlag(MODULE_ID, "soulDoll", {
       active: true,
       rarity: rarityKey,
       threshold: spec.threshold === Infinity ? null : spec.threshold,
       damageTaken: 0,
-      itemId: item?.id ?? null
+      itemId: item?.id ?? null,
+      humanoidTokenImg,
+      dragonTokenBackup
+    });
+
+    await syncActorAndMapTokens(actor, {
+      width: 1,
+      height: 1,
+      textureSrc: humanoidTokenImg
     });
 
     const existingEffect = actor.effects.find((e) => e.name === SOUL_DOLL_EFFECT_NAME);
@@ -74,31 +125,44 @@ export async function toggleSoulDoll(actor, soulDollItem = null, opts = {}) {
       ]);
     }
 
+    const extraAtk = actor._dragonProfile?.soulDollExtraAttacks ?? 0;
     await ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor }),
       content: `<div class="dragon-module-card">
         <h3>Soul Doll Activated (${spec.label})</h3>
-        <p><strong>${actor.name}</strong> shifts into humanoid form.</p>
+        <p><strong>${actor.name}</strong> shifts into humanoid form (1x1 Medium token).</p>
         <p>Stress Threshold: <strong>${spec.threshold === Infinity ? "Unlimited (Legendary)" : spec.threshold + " HP"}</strong> | Recovery: ${spec.recovery}</p>
-        <p><em>Dragon natural weapons suppressed; Humanoid Shen's Arts &amp; Paradigm proficiencies enabled.</em></p>
+        ${extraAtk > 0 ? `<p>Extra Attacks in Soul Doll form: <strong>+${extraAtk}</strong></p>` : ""}
+        <p><em>Dragon natural weapons suppressed; Paradigm proficiencies enabled.${!humanoidTokenImg ? " (Tip: set a humanoid token art via <code>game.dragonModule.setSoulDollTokenImage(actor, 'path/to/img.webp')</code>)" : ""}</em></p>
       </div>`
     });
   } else {
     const rarityKey = current.rarity || "uncommon";
     const spec = SOUL_DOLL_RARITIES[rarityKey] ?? SOUL_DOLL_RARITIES.uncommon;
+    const backup = current.dragonTokenBackup ?? {};
 
     await actor.setFlag(MODULE_ID, "soulDoll", {
       active: false,
       rarity: rarityKey,
       threshold: current.threshold ?? null,
       damageTaken: 0,
-      itemId: current.itemId ?? null
+      itemId: current.itemId ?? null,
+      humanoidTokenImg: current.humanoidTokenImg ?? null,
+      dragonTokenBackup: null
     });
 
     const existingEffects = actor.effects.filter((e) => e.name === SOUL_DOLL_EFFECT_NAME).map((e) => e.id);
     if (existingEffects.length > 0) {
       await actor.deleteEmbeddedDocuments("ActiveEffect", existingEffects);
     }
+
+    // Restore Dragon token size & texture on prototypeToken and active canvas tokens
+    const expectedDim = getTokenDimensionForSize(actor._dragonProfile?.physical?.sizeKey || actor.system?.traits?.size || "med");
+    await syncActorAndMapTokens(actor, {
+      width: backup.width ?? expectedDim,
+      height: backup.height ?? expectedDim,
+      textureSrc: backup.src || null
+    });
 
     // Common Soul Doll disintegrates on revert
     if (spec.singleUse && current.itemId) {
@@ -157,35 +221,34 @@ export function registerSoulDollAndShensArtsHooks() {
     }
   });
 
-  // 2. Enforce Shen's Arts Form Gating on Activity Use (dnd5e 5.3.3)
-  Hooks.on("dnd5e.preUseActivity", (activity, usageConfig, dialogConfig, messageConfig) => {
+  // 2. Soul Doll toggle & Destruction unarmed check on Activity Use (dnd5e 5.3.3)
+  Hooks.on("dnd5e.preUseActivity", (activity) => {
     const item = activity?.item;
     const actor = item?.actor;
     if (!item || !actor) return true;
 
-    // Soul Doll item activation toggle
     if (item.getFlag(MODULE_ID, "isSoulDollItem")) {
       toggleSoulDoll(actor, item);
       return false;
     }
 
-    if (!game.settings.get(MODULE_ID, "autoShensArtsGating")) return true;
-
-    const artKey = item.getFlag(MODULE_ID, "shensArtKey");
-    if (!artKey) return true;
-
-    const isDragonForm = !actor.getFlag(MODULE_ID, "soulDoll.active");
-    if (!isShensArtUsable(artKey, isDragonForm)) {
-      ui.notifications.warn(
-        `${item.name} is a humanoid-body Wulong Art and cannot be used in Dragon form. Activate a Soul Doll first.`
-      );
-      return false;
+    if (game.settings.get(MODULE_ID, "autoShensArtsGating")) {
+      const artKey = item.getFlag(MODULE_ID, "shensArtKey");
+      if (artKey) {
+        const isDragonForm = !actor.getFlag(MODULE_ID, "soulDoll.active");
+        if (!isShensArtUsable(artKey, isDragonForm)) {
+          ui.notifications.warn(
+            `${item.name} requires humanoid unarmed strikes and cannot be used with Dragon natural weapons.`
+          );
+          return false;
+        }
+      }
     }
 
     return true;
   });
 
-  // 3. Also block Natural Weapons in Soul Doll form if somehow triggered
+  // 3. Block Natural Weapons in Soul Doll form
   Hooks.on("dnd5e.preUseActivity", (activity) => {
     const item = activity?.item;
     const actor = item?.actor;

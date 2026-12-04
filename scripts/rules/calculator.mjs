@@ -3,8 +3,9 @@ import {
   ARCANIST_SPELL_POINTS,
   DRAGON_PROGRESSION,
   MAGIC_ITEM_HOARD_GP,
-  SHENS_ARTS_USABLE_IN_DRAGON_FORM,
-  SIZE_TIERS
+  SHENS_ARTS_HUMANOID_UNARMED_ONLY,
+  SIZE_TIERS,
+  SIZE_TO_TOKEN_DIM
 } from "./constants.mjs";
 
 /**
@@ -301,14 +302,44 @@ export function computeNaturalArmor({ dragonLevel, dexMod, instinct, soulDollAct
 
 /**
  * Determine whether a Shen's Art is usable in the current form.
- * @param {string} artIdentifier - e.g. "void-perception", "empty-vessel"
+ * Outdated Dragon-form restriction removed; only Destruction requires humanoid unarmed strikes.
+ * @param {string} artIdentifier
  * @param {boolean} isDragonForm - true when NOT in Soul Doll / humanoid form
  * @returns {boolean}
  */
 export function isShensArtUsable(artIdentifier, isDragonForm) {
   if (!isDragonForm) return true;
   const normalized = String(artIdentifier || "").toLowerCase().trim();
-  return SHENS_ARTS_USABLE_IN_DRAGON_FORM.has(normalized);
+  return !SHENS_ARTS_HUMANOID_UNARMED_ONLY.has(normalized);
+}
+
+/**
+ * Compute Imperator Plan of Attack bonus damage dice (Dragonflight p. 55 & p. 135).
+ * @param {number} dragonLevel
+ * @param {boolean} [hasDeadlyPrecision]
+ * @returns {string}
+ */
+export function getPlanOfAttackDice(dragonLevel, hasDeadlyPrecision = false) {
+  const lvl = Math.max(1, Number(dragonLevel || 1));
+  if (hasDeadlyPrecision || lvl >= 22) {
+    if (lvl >= 30) return "40d12";
+    if (lvl >= 26) return "30d12";
+    if (lvl >= 22) return "20d12";
+  }
+  if (lvl >= 20) return "10d12";
+  if (lvl >= 14) return "8d12";
+  if (lvl >= 10) return "6d12";
+  if (lvl >= 6) return "4d12";
+  return "2d12";
+}
+
+/**
+ * Get Foundry token width/height for a dnd5e size key.
+ * @param {string} sizeKey
+ * @returns {number}
+ */
+export function getTokenDimensionForSize(sizeKey) {
+  return SIZE_TO_TOKEN_DIM[sizeKey] ?? 1;
 }
 
 /**
