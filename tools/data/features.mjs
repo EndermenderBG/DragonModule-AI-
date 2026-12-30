@@ -207,9 +207,9 @@ export function buildFeaturesPack() {
         pack: PACK,
         key,
         name,
-        description: `<p><strong>Dragonflight Formation:</strong> ${desc}</p>`,
+        description: `<p><strong>Dragonflight Formation (Optional Rule):</strong> ${desc}</p>`,
         img: "icons/creatures/abilities/wing-bat-purple-blue.webp",
-        typeValue: "feat"
+        typeValue: "supernaturalGift"
       })
     );
   }

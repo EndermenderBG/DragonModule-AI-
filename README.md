@@ -15,10 +15,3 @@ Foundry VTT v14 / `dnd5e` **5.3.3** module implementing **2CGaming's Dragonfligh
 2. In Foundry VTT Setup → **Add-on Modules** → **Install Module**, paste the Manifest URL:
    `https://raw.githubusercontent.com/EndermenderBG/DragonModule-AI-/main/module.json`
 3. Ensure **libWrapper** is enabled alongside **Dragonflight & Monarchia Homebrew** in your world.
-
-## Plutonium Charactermancer Support
-To use **Dragonflight**, **Dragon Errata**, and **Shen's Arts** directly inside **Plutonium's Charactermancer**:
-1. Open **Plutonium** → **Homebrew Manager** (or **Configure → Homebrew**).
-2. Add the 5etools Homebrew JSON URL:
-   `https://raw.githubusercontent.com/EndermenderBG/DragonModule-AI-/main/homebrew/dragonflight-5etools.json`
-3. All 34 Dragon Species, `Dragon` (1–20) & `Great Wyrm` (21–30) classes, `Arcanist`/`Knight`/`Imperator` subclasses, Dragon Feats, Wisdoms, Shen's Arts, Items, and 18 Epic Spells will appear in Plutonium's Charactermancer and Importer, and `dragon-module`'s automation hooks will automatically recognize them.
