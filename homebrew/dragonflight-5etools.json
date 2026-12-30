@@ -20,7 +20,7 @@
       "DF": "Dragon Feat"
     },
     "dateAdded": 1700000000,
-    "dateLastModified": 1798640812
+    "dateLastModified": 1798641548
   },
   "race": [
     {
@@ -1592,11 +1592,51 @@
       "classSource": "Dragonflight",
       "spellcastingAbility": "cha",
       "casterProgression": "full",
+      "cantripProgression": [
+        0,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "spellsKnownProgression": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        15,
+        15,
+        15,
+        15
+      ],
       "subclassSpells": [
-        {
-          "className": "Sorcerer",
-          "classSource": "PHB"
-        },
         {
           "className": "Sorcerer",
           "classSource": "XPHB"
@@ -1697,7 +1737,7 @@
       "classSource": "Dragonflight",
       "level": 3,
       "entries": [
-        "When you reach 3rd level, and again at 8th, 11th, 15th, and 18th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1, up to your Age Category maximum."
+        "When you reach 3rd level, and again at 8th, 11th, 15th, and 18th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
       ]
     },
     {
@@ -1747,7 +1787,7 @@
       "classSource": "Dragonflight",
       "level": 8,
       "entries": [
-        "Increase ability scores up to your Age Category maximum."
+        "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
       ]
     },
     {
@@ -1777,7 +1817,7 @@
       "classSource": "Dragonflight",
       "level": 11,
       "entries": [
-        "Increase ability scores up to your Age Category maximum."
+        "When you reach 11th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
       ]
     },
     {
@@ -1817,7 +1857,7 @@
       "classSource": "Dragonflight",
       "level": 15,
       "entries": [
-        "Increase ability scores up to your Age Category maximum."
+        "When you reach 15th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
       ]
     },
     {
@@ -1847,7 +1887,7 @@
       "classSource": "Dragonflight",
       "level": 18,
       "entries": [
-        "Increase ability scores up to your Age Category maximum."
+        "When you reach 18th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
       ]
     },
     {
