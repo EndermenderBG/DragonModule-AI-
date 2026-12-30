@@ -277,9 +277,10 @@ export function registerActorScalingHooks() {
         // Senses (Age Category + Specialized Senses)
         if (!soulDollActive && this.system.attributes?.senses) {
           const senses = this.system.attributes.senses;
+          const senseRanges = senses.ranges ?? senses;
           const mult = hasFeature(this, "specialized-senses") || hasFeature(this, "specialized senses") ? 2 : 1;
-          senses.blindsight = Math.max(senses.blindsight ?? 0, age.blindsight * mult);
-          senses.darkvision = Math.max(senses.darkvision ?? 0, age.darkvision * mult);
+          senseRanges.blindsight = Math.max(senseRanges.blindsight ?? 0, age.blindsight * mult);
+          senseRanges.darkvision = Math.max(senseRanges.darkvision ?? 0, age.darkvision * mult);
         }
       }
 
