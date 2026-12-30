@@ -15,7 +15,7 @@
       }
     ],
     "dateAdded": 1700000000,
-    "dateLastModified": 1798634294
+    "dateLastModified": 1798636394
   },
   "race": [
     {
@@ -1314,42 +1314,42 @@
       },
       "subclassTitle": "Dragon Paradigm",
       "classFeatures": [
-        "Age Category: Wyrmling|Dragon||1",
-        "Draconic Instinct|Dragon||1",
-        "Dragon Body Type|Dragon||1",
-        "Hoard|Dragon||1",
+        "Age Category: Wyrmling|Dragon|Dragonflight|1",
+        "Draconic Instinct|Dragon|Dragonflight|1",
+        "Dragon Body Type|Dragon|Dragonflight|1",
+        "Hoard|Dragon|Dragonflight|1",
         {
-          "classFeature": "Dragon Paradigm|Dragon||2",
+          "classFeature": "Dragon Paradigm|Dragon|Dragonflight|2",
           "gainSubclassFeature": true
         },
-        "Ability Score Improvement|Dragon||3",
-        "Multiattack|Dragon||4",
-        "Dragon Feat|Dragon||5",
+        "Ability Score Improvement|Dragon|Dragonflight|3",
+        "Multiattack|Dragon|Dragonflight|4",
+        "Dragon Feat|Dragon|Dragonflight|5",
         {
-          "classFeature": "Dragon Paradigm Feature|Dragon||6",
+          "classFeature": "Dragon Paradigm Feature|Dragon|Dragonflight|6",
           "gainSubclassFeature": true
         },
-        "Age Category: Young|Dragon||7",
-        "Ability Score Improvement|Dragon||8",
-        "Dragon Feat|Dragon||9",
+        "Age Category: Young|Dragon|Dragonflight|7",
+        "Ability Score Improvement|Dragon|Dragonflight|8",
+        "Dragon Feat|Dragon|Dragonflight|9",
         {
-          "classFeature": "Dragon Paradigm Feature|Dragon||10",
+          "classFeature": "Dragon Paradigm Feature|Dragon|Dragonflight|10",
           "gainSubclassFeature": true
         },
-        "Ability Score Improvement|Dragon||11",
-        "Dragon Feat|Dragon||12",
-        "Age Category: Adult|Dragon||13",
-        "Multiattack (3)|Dragon||14",
-        "Ability Score Improvement|Dragon||15",
+        "Ability Score Improvement|Dragon|Dragonflight|11",
+        "Dragon Feat|Dragon|Dragonflight|12",
+        "Age Category: Adult|Dragon|Dragonflight|13",
+        "Multiattack (3)|Dragon|Dragonflight|14",
+        "Ability Score Improvement|Dragon|Dragonflight|15",
         {
-          "classFeature": "Dragon Paradigm Feature|Dragon||16",
+          "classFeature": "Dragon Paradigm Feature|Dragon|Dragonflight|16",
           "gainSubclassFeature": true
         },
-        "Dragon Feat|Dragon||17",
-        "Ability Score Improvement|Dragon||18",
-        "Age Category: Ancient|Dragon||19",
+        "Dragon Feat|Dragon|Dragonflight|17",
+        "Ability Score Improvement|Dragon|Dragonflight|18",
+        "Age Category: Ancient|Dragon|Dragonflight|19",
         {
-          "classFeature": "Dragon Paradigm Feature|Dragon||20",
+          "classFeature": "Dragon Paradigm Feature|Dragon|Dragonflight|20",
           "gainSubclassFeature": true
         }
       ]
@@ -1363,16 +1363,16 @@
       },
       "proficiency": [],
       "classFeatures": [
-        "Age Category: Great Wyrm|Great Wyrm||1",
-        "Epic Dragon Paradigm|Great Wyrm||2",
-        "Draconic Ascension (2)|Great Wyrm||3",
-        "Council of Wyrms|Great Wyrm||4",
-        "Draconic Ascension (3)|Great Wyrm||5",
-        "Terrifying Presence|Great Wyrm||6",
-        "Draconic Ascension (4)|Great Wyrm||7",
-        "Domain Mastery|Great Wyrm||8",
-        "Draconic Ascension (5)|Great Wyrm||9",
-        "Venerable Elder|Great Wyrm||10"
+        "Age Category: Great Wyrm|Great Wyrm|Dragonflight|1",
+        "Epic Dragon Paradigm|Great Wyrm|Dragonflight|2",
+        "Draconic Ascension (2)|Great Wyrm|Dragonflight|3",
+        "Council of Wyrms|Great Wyrm|Dragonflight|4",
+        "Draconic Ascension (3)|Great Wyrm|Dragonflight|5",
+        "Terrifying Presence|Great Wyrm|Dragonflight|6",
+        "Draconic Ascension (4)|Great Wyrm|Dragonflight|7",
+        "Domain Mastery|Great Wyrm|Dragonflight|8",
+        "Draconic Ascension (5)|Great Wyrm|Dragonflight|9",
+        "Venerable Elder|Great Wyrm|Dragonflight|10"
       ]
     }
   ],
@@ -1386,11 +1386,11 @@
       "spellcastingAbility": "cha",
       "casterProgression": "full",
       "subclassFeatures": [
-        "Draconic Magic & Arcane Jaws|Dragon||Arcanist||2",
-        "Spellflurry|Dragon||Arcanist||6",
-        "Mystical Heritage|Dragon||Arcanist||10",
-        "Spellbreath Weapon|Dragon||Arcanist||16",
-        "High Arcanist|Dragon||Arcanist||20"
+        "Draconic Magic & Arcane Jaws|Dragon|Dragonflight|Arcanist|Dragonflight|2",
+        "Spellflurry|Dragon|Dragonflight|Arcanist|Dragonflight|6",
+        "Mystical Heritage|Dragon|Dragonflight|Arcanist|Dragonflight|10",
+        "Spellbreath Weapon|Dragon|Dragonflight|Arcanist|Dragonflight|16",
+        "High Arcanist|Dragon|Dragonflight|Arcanist|Dragonflight|20"
       ]
     },
     {
@@ -1400,11 +1400,11 @@
       "className": "Dragon",
       "classSource": "Dragonflight",
       "subclassFeatures": [
-        "Primal Fury & Honor the Code|Dragon||Knight||2",
-        "Knightly Arts|Dragon||Knight||6",
-        "Advanced Techniques|Dragon||Knight||10",
-        "Conquering Power|Dragon||Knight||16",
-        "Dragonaut|Dragon||Knight||20"
+        "Primal Fury & Honor the Code|Dragon|Dragonflight|Knight|Dragonflight|2",
+        "Knightly Arts|Dragon|Dragonflight|Knight|Dragonflight|6",
+        "Advanced Techniques|Dragon|Dragonflight|Knight|Dragonflight|10",
+        "Conquering Power|Dragon|Dragonflight|Knight|Dragonflight|16",
+        "Dragonaut|Dragon|Dragonflight|Knight|Dragonflight|20"
       ]
     },
     {
@@ -1414,11 +1414,11 @@
       "className": "Dragon",
       "classSource": "Dragonflight",
       "subclassFeatures": [
-        "Tactical Genius & Plan of Attack|Dragon||Imperator||2",
-        "Draconic Brilliance|Dragon||Imperator||6",
-        "Dragonsworn Servant|Dragon||Imperator||10",
-        "Supernatural Presence|Dragon||Imperator||16",
-        "Dragon Sovereign|Dragon||Imperator||20"
+        "Tactical Genius & Plan of Attack|Dragon|Dragonflight|Imperator|Dragonflight|2",
+        "Draconic Brilliance|Dragon|Dragonflight|Imperator|Dragonflight|6",
+        "Dragonsworn Servant|Dragon|Dragonflight|Imperator|Dragonflight|10",
+        "Supernatural Presence|Dragon|Dragonflight|Imperator|Dragonflight|16",
+        "Dragon Sovereign|Dragon|Dragonflight|Imperator|Dragonflight|20"
       ]
     }
   ],
@@ -2699,6 +2699,8 @@
     {
       "name": "Soul Doll (Common)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "common",
       "reqAttune": true,
       "entries": [
@@ -2711,6 +2713,8 @@
     {
       "name": "Soul Doll (Uncommon)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "uncommon",
       "reqAttune": true,
       "entries": [
@@ -2723,6 +2727,8 @@
     {
       "name": "Soul Doll (Rare)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "rare",
       "reqAttune": true,
       "entries": [
@@ -2735,7 +2741,9 @@
     {
       "name": "Soul Doll (Very Rare)",
       "source": "Dragonflight",
-      "rarity": "veryRare",
+      "type": "G",
+      "wondrous": true,
+      "rarity": "very rare",
       "reqAttune": true,
       "entries": [
         "Requires Attunement (Immortal/Dragon)",
@@ -2747,6 +2755,8 @@
     {
       "name": "Soul Doll (Legendary)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "legendary",
       "reqAttune": true,
       "entries": [
@@ -2759,6 +2769,7 @@
     {
       "name": "Light Dragon Mail",
       "source": "Dragonflight",
+      "type": "LA",
       "rarity": "rare",
       "value": 800000,
       "ac": 20,
@@ -2770,7 +2781,8 @@
     {
       "name": "Medium Dragon Mail",
       "source": "Dragonflight",
-      "rarity": "veryRare",
+      "type": "MA",
+      "rarity": "very rare",
       "value": 2000000,
       "ac": 22,
       "strength": "21",
@@ -2782,6 +2794,7 @@
     {
       "name": "Heavy Dragon Mail",
       "source": "Dragonflight",
+      "type": "HA",
       "rarity": "legendary",
       "value": 10000000,
       "ac": 24,
@@ -2794,6 +2807,7 @@
     {
       "name": "Super Heavy Dragon Mail",
       "source": "Dragonflight",
+      "type": "HA",
       "rarity": "artifact",
       "value": 100000000,
       "ac": 30,
@@ -2806,6 +2820,8 @@
     {
       "name": "Gemstone Heart (Common)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "common",
       "reqAttune": true,
       "entries": [
@@ -2816,6 +2832,8 @@
     {
       "name": "Gemstone Heart (Uncommon)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "uncommon",
       "reqAttune": true,
       "entries": [
@@ -2826,6 +2844,8 @@
     {
       "name": "Gemstone Heart (Rare)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "rare",
       "reqAttune": true,
       "entries": [
@@ -2836,7 +2856,9 @@
     {
       "name": "Gemstone Heart (Very Rare)",
       "source": "Dragonflight",
-      "rarity": "veryRare",
+      "type": "G",
+      "wondrous": true,
+      "rarity": "very rare",
       "reqAttune": true,
       "entries": [
         "Requires Attunement (Psionically Active)",
@@ -2846,6 +2868,8 @@
     {
       "name": "Pocket Hoard (Rare)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "rare",
       "entries": [
         "Extradimensional hoard gem. Capacity: 150 cubic feet, 1,500 lbs."
@@ -2854,7 +2878,9 @@
     {
       "name": "Pocket Hoard (Very Rare)",
       "source": "Dragonflight",
-      "rarity": "veryRare",
+      "type": "G",
+      "wondrous": true,
+      "rarity": "very rare",
       "entries": [
         "Extradimensional hoard gem. Capacity: 600 cubic feet, 20,000 lbs."
       ]
@@ -2862,6 +2888,8 @@
     {
       "name": "Pocket Hoard (Legendary)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "legendary",
       "entries": [
         "Extradimensional hoard gem. Capacity: 1,000 cubic meters (~35k cu ft), unlimited weight."
@@ -2870,6 +2898,8 @@
     {
       "name": "Dragonforged Wargear (+1/+2)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "rare",
       "reqAttune": true,
       "entries": [
@@ -2880,7 +2910,9 @@
     {
       "name": "Dragonforged Wargear (+2/+4)",
       "source": "Dragonflight",
-      "rarity": "veryRare",
+      "type": "G",
+      "wondrous": true,
+      "rarity": "very rare",
       "reqAttune": true,
       "entries": [
         "Requires Attunement",
@@ -2890,6 +2922,8 @@
     {
       "name": "Dragonforged Wargear (+3/+6)",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "legendary",
       "reqAttune": true,
       "entries": [
@@ -2900,6 +2934,8 @@
     {
       "name": "Goldstar",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "rare",
       "reqAttune": true,
       "entries": [
@@ -2910,7 +2946,9 @@
     {
       "name": "Orb of Change",
       "source": "Dragonflight",
-      "rarity": "veryRare",
+      "type": "G",
+      "wondrous": true,
+      "rarity": "very rare",
       "entries": [
         "Action: permanently change your dragon species to another species within the same family."
       ]
@@ -2918,6 +2956,8 @@
     {
       "name": "Man-skin",
       "source": "Dragonflight",
+      "type": "G",
+      "wondrous": true,
       "rarity": "uncommon",
       "reqAttune": true,
       "entries": [
@@ -3151,6 +3191,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3185,6 +3229,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3219,6 +3267,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3253,6 +3305,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3286,6 +3342,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3320,6 +3380,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "hour",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3387,6 +3451,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3421,6 +3489,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],
@@ -3488,6 +3560,10 @@
       "duration": [
         {
           "type": "timed",
+          "duration": {
+            "type": "minute",
+            "amount": 1
+          },
           "concentration": true
         }
       ],

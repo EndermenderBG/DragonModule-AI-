@@ -64,29 +64,29 @@ function build5etoolsJson() {
     },
     subclassTitle: "Dragon Paradigm",
     classFeatures: [
-      "Age Category: Wyrmling|Dragon||1",
-      "Draconic Instinct|Dragon||1",
-      "Dragon Body Type|Dragon||1",
-      "Hoard|Dragon||1",
-      { classFeature: "Dragon Paradigm|Dragon||2", gainSubclassFeature: true },
-      "Ability Score Improvement|Dragon||3",
-      "Multiattack|Dragon||4",
-      "Dragon Feat|Dragon||5",
-      { classFeature: "Dragon Paradigm Feature|Dragon||6", gainSubclassFeature: true },
-      "Age Category: Young|Dragon||7",
-      "Ability Score Improvement|Dragon||8",
-      "Dragon Feat|Dragon||9",
-      { classFeature: "Dragon Paradigm Feature|Dragon||10", gainSubclassFeature: true },
-      "Ability Score Improvement|Dragon||11",
-      "Dragon Feat|Dragon||12",
-      "Age Category: Adult|Dragon||13",
-      "Multiattack (3)|Dragon||14",
-      "Ability Score Improvement|Dragon||15",
-      { classFeature: "Dragon Paradigm Feature|Dragon||16", gainSubclassFeature: true },
-      "Dragon Feat|Dragon||17",
-      "Ability Score Improvement|Dragon||18",
-      "Age Category: Ancient|Dragon||19",
-      { classFeature: "Dragon Paradigm Feature|Dragon||20", gainSubclassFeature: true }
+      `Age Category: Wyrmling|Dragon|${SOURCE_CODE}|1`,
+      `Draconic Instinct|Dragon|${SOURCE_CODE}|1`,
+      `Dragon Body Type|Dragon|${SOURCE_CODE}|1`,
+      `Hoard|Dragon|${SOURCE_CODE}|1`,
+      { classFeature: `Dragon Paradigm|Dragon|${SOURCE_CODE}|2`, gainSubclassFeature: true },
+      `Ability Score Improvement|Dragon|${SOURCE_CODE}|3`,
+      `Multiattack|Dragon|${SOURCE_CODE}|4`,
+      `Dragon Feat|Dragon|${SOURCE_CODE}|5`,
+      { classFeature: `Dragon Paradigm Feature|Dragon|${SOURCE_CODE}|6`, gainSubclassFeature: true },
+      `Age Category: Young|Dragon|${SOURCE_CODE}|7`,
+      `Ability Score Improvement|Dragon|${SOURCE_CODE}|8`,
+      `Dragon Feat|Dragon|${SOURCE_CODE}|9`,
+      { classFeature: `Dragon Paradigm Feature|Dragon|${SOURCE_CODE}|10`, gainSubclassFeature: true },
+      `Ability Score Improvement|Dragon|${SOURCE_CODE}|11`,
+      `Dragon Feat|Dragon|${SOURCE_CODE}|12`,
+      `Age Category: Adult|Dragon|${SOURCE_CODE}|13`,
+      `Multiattack (3)|Dragon|${SOURCE_CODE}|14`,
+      `Ability Score Improvement|Dragon|${SOURCE_CODE}|15`,
+      { classFeature: `Dragon Paradigm Feature|Dragon|${SOURCE_CODE}|16`, gainSubclassFeature: true },
+      `Dragon Feat|Dragon|${SOURCE_CODE}|17`,
+      `Ability Score Improvement|Dragon|${SOURCE_CODE}|18`,
+      `Age Category: Ancient|Dragon|${SOURCE_CODE}|19`,
+      { classFeature: `Dragon Paradigm Feature|Dragon|${SOURCE_CODE}|20`, gainSubclassFeature: true }
     ]
   };
 
@@ -96,16 +96,16 @@ function build5etoolsJson() {
     hd: { number: 10, faces: 12 },
     proficiency: [],
     classFeatures: [
-      "Age Category: Great Wyrm|Great Wyrm||1",
-      "Epic Dragon Paradigm|Great Wyrm||2",
-      "Draconic Ascension (2)|Great Wyrm||3",
-      "Council of Wyrms|Great Wyrm||4",
-      "Draconic Ascension (3)|Great Wyrm||5",
-      "Terrifying Presence|Great Wyrm||6",
-      "Draconic Ascension (4)|Great Wyrm||7",
-      "Domain Mastery|Great Wyrm||8",
-      "Draconic Ascension (5)|Great Wyrm||9",
-      "Venerable Elder|Great Wyrm||10"
+      `Age Category: Great Wyrm|Great Wyrm|${SOURCE_CODE}|1`,
+      `Epic Dragon Paradigm|Great Wyrm|${SOURCE_CODE}|2`,
+      `Draconic Ascension (2)|Great Wyrm|${SOURCE_CODE}|3`,
+      `Council of Wyrms|Great Wyrm|${SOURCE_CODE}|4`,
+      `Draconic Ascension (3)|Great Wyrm|${SOURCE_CODE}|5`,
+      `Terrifying Presence|Great Wyrm|${SOURCE_CODE}|6`,
+      `Draconic Ascension (4)|Great Wyrm|${SOURCE_CODE}|7`,
+      `Domain Mastery|Great Wyrm|${SOURCE_CODE}|8`,
+      `Draconic Ascension (5)|Great Wyrm|${SOURCE_CODE}|9`,
+      `Venerable Elder|Great Wyrm|${SOURCE_CODE}|10`
     ]
   };
 
@@ -119,11 +119,11 @@ function build5etoolsJson() {
       spellcastingAbility: "cha",
       casterProgression: "full",
       subclassFeatures: [
-        "Draconic Magic & Arcane Jaws|Dragon||Arcanist||2",
-        "Spellflurry|Dragon||Arcanist||6",
-        "Mystical Heritage|Dragon||Arcanist||10",
-        "Spellbreath Weapon|Dragon||Arcanist||16",
-        "High Arcanist|Dragon||Arcanist||20"
+        `Draconic Magic & Arcane Jaws|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|2`,
+        `Spellflurry|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|6`,
+        `Mystical Heritage|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|10`,
+        `Spellbreath Weapon|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|16`,
+        `High Arcanist|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|20`
       ]
     },
     {
@@ -133,11 +133,11 @@ function build5etoolsJson() {
       className: "Dragon",
       classSource: SOURCE_CODE,
       subclassFeatures: [
-        "Primal Fury & Honor the Code|Dragon||Knight||2",
-        "Knightly Arts|Dragon||Knight||6",
-        "Advanced Techniques|Dragon||Knight||10",
-        "Conquering Power|Dragon||Knight||16",
-        "Dragonaut|Dragon||Knight||20"
+        `Primal Fury & Honor the Code|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|2`,
+        `Knightly Arts|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|6`,
+        `Advanced Techniques|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|10`,
+        `Conquering Power|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|16`,
+        `Dragonaut|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|20`
       ]
     },
     {
@@ -147,11 +147,11 @@ function build5etoolsJson() {
       className: "Dragon",
       classSource: SOURCE_CODE,
       subclassFeatures: [
-        "Tactical Genius & Plan of Attack|Dragon||Imperator||2",
-        "Draconic Brilliance|Dragon||Imperator||6",
-        "Dragonsworn Servant|Dragon||Imperator||10",
-        "Supernatural Presence|Dragon||Imperator||16",
-        "Dragon Sovereign|Dragon||Imperator||20"
+        `Tactical Genius & Plan of Attack|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|2`,
+        `Draconic Brilliance|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|6`,
+        `Dragonsworn Servant|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|10`,
+        `Supernatural Presence|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|16`,
+        `Dragon Sovereign|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|20`
       ]
     }
   ];
@@ -223,33 +223,58 @@ function build5etoolsJson() {
   }));
 
   // 4. Items (Soul Dolls, Dragon Mail, Gemstone Hearts, Pocket Hoards, Wargear)
+  const rarityMap = {
+    common: "common",
+    uncommon: "uncommon",
+    rare: "rare",
+    veryRare: "very rare",
+    legendary: "legendary",
+    artifact: "artifact"
+  };
+  const armorTypeMap = { light: "LA", medium: "MA", heavy: "HA" };
   const item = gearItems
     .filter((i) => i.type === "equipment")
-    .map((eq) => ({
-      name: eq.name,
-      source: SOURCE_CODE,
-      rarity: eq.system.rarity || "none",
-      reqAttune: eq.system.attunement === "required" ? true : undefined,
-      value: eq.system.price?.value ? eq.system.price.value * 100 : undefined,
-      ac: eq.system.armor?.value || undefined,
-      strength: eq.system.strength ? String(eq.system.strength) : undefined,
-      stealth: eq.system.properties?.includes("stealthDisadvantage") || undefined,
-      entries: toEntries(eq.system.description.value)
-    }));
+    .map((eq) => {
+      const armorType = armorTypeMap[eq.system.type?.value];
+      return {
+        name: eq.name,
+        source: SOURCE_CODE,
+        type: armorType || "G",
+        wondrous: !armorType ? true : undefined,
+        rarity: rarityMap[eq.system.rarity] || "none",
+        reqAttune: eq.system.attunement === "required" ? true : undefined,
+        value: eq.system.price?.value ? eq.system.price.value * 100 : undefined,
+        ac: eq.system.armor?.value || undefined,
+        strength: eq.system.strength ? String(eq.system.strength) : undefined,
+        stealth: eq.system.properties?.includes("stealthDisadvantage") || undefined,
+        entries: toEntries(eq.system.description.value)
+      };
+    });
 
   // 5. Epic Spells
   const schoolMap = { abj: "A", con: "C", div: "D", enc: "E", evo: "V", ill: "I", nec: "N", trs: "T" };
-  const spell = spellItems.map((sp) => ({
-    name: sp.name,
-    source: SOURCE_CODE,
-    level: 9,
-    school: schoolMap[sp.system.school] || "V",
-    time: [{ number: 1, unit: "action" }],
-    range: { type: "point", distance: { type: "feet", amount: sp.system.range?.value || 120 } },
-    components: { v: true, s: true, m: sp.system.materials?.value || undefined },
-    duration: [{ type: sp.system.duration?.units === "inst" ? "instant" : "timed", concentration: sp.system.properties?.includes("concentration") || undefined }],
-    entries: toEntries(sp.system.description.value)
-  }));
+  const spell = spellItems.map((sp) => {
+    const durUnit = sp.system.duration?.units || "inst";
+    const durObj =
+      durUnit === "inst"
+        ? { type: "instant" }
+        : {
+            type: "timed",
+            duration: { type: durUnit === "hour" ? "hour" : "minute", amount: sp.system.duration?.value || 1 },
+            concentration: sp.system.properties?.includes("concentration") || undefined
+          };
+    return {
+      name: sp.name,
+      source: SOURCE_CODE,
+      level: 9,
+      school: schoolMap[sp.system.school] || "V",
+      time: [{ number: 1, unit: "action" }],
+      range: { type: "point", distance: { type: "feet", amount: sp.system.range?.value || 120 } },
+      components: { v: true, s: true, m: sp.system.materials?.value || undefined },
+      duration: [durObj],
+      entries: toEntries(sp.system.description.value)
+    };
+  });
 
   return {
     _meta: {
