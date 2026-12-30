@@ -71,7 +71,9 @@ export function registerVoiceAndSpellPointsHooks() {
     const actor = item?.actor;
     if (!item || !actor) return;
 
-    const wisdomKey = item.getFlag(MODULE_ID, "wisdomKey");
+    const wisdomKey =
+      item.getFlag(MODULE_ID, "wisdomKey") ||
+      ((item.name || "").toLowerCase().includes("body coat") ? "body-coat" : null);
     if (wisdomKey === "body-coat") {
       const pb = actor.system?.attributes?.prof ?? 2;
       const tempHp = 10 * pb;

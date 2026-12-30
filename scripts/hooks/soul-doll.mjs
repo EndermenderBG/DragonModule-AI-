@@ -227,13 +227,15 @@ export function registerSoulDollAndShensArtsHooks() {
     const actor = item?.actor;
     if (!item || !actor) return true;
 
-    if (item.getFlag(MODULE_ID, "isSoulDollItem")) {
+    const itemNameLower = (item.name || "").toLowerCase();
+    const isSoulDoll = item.getFlag(MODULE_ID, "isSoulDollItem") || itemNameLower.includes("soul doll");
+    if (isSoulDoll) {
       toggleSoulDoll(actor, item);
       return false;
     }
 
     if (game.settings.get(MODULE_ID, "autoShensArtsGating")) {
-      const artKey = item.getFlag(MODULE_ID, "shensArtKey");
+      const artKey = item.getFlag(MODULE_ID, "shensArtKey") || (itemNameLower.startsWith("destruction") ? "destruction" : null);
       if (artKey) {
         const isDragonForm = !actor.getFlag(MODULE_ID, "soulDoll.active");
         if (!isShensArtUsable(artKey, isDragonForm)) {
