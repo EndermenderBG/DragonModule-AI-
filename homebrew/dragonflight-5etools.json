@@ -14,8 +14,13 @@
         ]
       }
     ],
+    "optionalFeatureTypes": {
+      "DI": "Draconic Instinct",
+      "DBT": "Dragon Body Type",
+      "DF": "Dragon Feat"
+    },
     "dateAdded": 1700000000,
-    "dateLastModified": 1798638358
+    "dateLastModified": 1798640812
   },
   "race": [
     {
@@ -1429,6 +1434,92 @@
         ]
       },
       "subclassTitle": "Dragon Paradigm",
+      "optionalfeatureProgression": [
+        {
+          "name": "Draconic Instinct",
+          "featureType": [
+            "DI"
+          ],
+          "progression": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Dragon Body Type",
+          "featureType": [
+            "DBT"
+          ],
+          "progression": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Dragon Feat",
+          "featureType": [
+            "DF"
+          ],
+          "progression": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      ],
       "classFeatures": [
         "Age Category: Wyrmling|Dragon|Dragonflight|1",
         "Draconic Instinct|Dragon|Dragonflight|1",
@@ -1501,6 +1592,16 @@
       "classSource": "Dragonflight",
       "spellcastingAbility": "cha",
       "casterProgression": "full",
+      "subclassSpells": [
+        {
+          "className": "Sorcerer",
+          "classSource": "PHB"
+        },
+        {
+          "className": "Sorcerer",
+          "classSource": "XPHB"
+        }
+      ],
       "subclassFeatures": [
         "Arcanist|Dragon|Dragonflight|Arcanist|Dragonflight|2",
         "Spellflurry|Dragon|Dragonflight|Arcanist|Dragonflight|6",
@@ -1596,7 +1697,7 @@
       "classSource": "Dragonflight",
       "level": 3,
       "entries": [
-        "Increase ability scores up to your Age Category maximum."
+        "When you reach 3rd level, and again at 8th, 11th, 15th, and 18th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1, up to your Age Category maximum."
       ]
     },
     {
@@ -2100,6 +2201,620 @@
       "level": 20,
       "entries": [
         "Use INT saves for WIS/CHA; roll 3d20 with advantage."
+      ]
+    }
+  ],
+  "optionalfeature": [
+    {
+      "name": "Body Type: Wyrm",
+      "source": "Dragonflight",
+      "featureType": [
+        "DBT"
+      ],
+      "entries": [
+        "Dexterous Claws. Your front claws possess an opposable thumb and flexible joints, allowing you to hold and manipulate objects, structures, and magic items.",
+        "Dragon Errata: Your natural weapons count as Finesse weapons. If you choose the Cunning option for Draconic Instinct, you add your Dexterity bonus twice to your natural weapon's damage."
+      ]
+    },
+    {
+      "name": "Body Type: Land Drake",
+      "source": "Dragonflight",
+      "featureType": [
+        "DBT"
+      ],
+      "entries": [
+        "Flightless. You do not possess a flying speed.",
+        "Mighty Form. Your ability score maximum for Strength, Dexterity, and Constitution is always increased by 2, and you increase two of those ability scores by 2, up to your ability score maximum.",
+        "Dragon Errata: You gain a burrowing speed of 20 feet (halved through stone or bedrock)."
+      ]
+    },
+    {
+      "name": "Body Type: Wind Serpent",
+      "source": "Dragonflight",
+      "featureType": [
+        "DBT"
+      ],
+      "entries": [
+        "Mystic Flight. Your flying speed gains the hover trait, and you are weightless unless you choose not to be.",
+        "Dragon Errata: You can use Disengage, Dash, or Dodge as a bonus action once per short or long rest (or as a free action if you are of the Imperator Paradigm)."
+      ]
+    },
+    {
+      "name": "Body Type: Wyvern",
+      "source": "Dragonflight",
+      "featureType": [
+        "DBT"
+      ],
+      "entries": [
+        "Mighty Wings. Your base flying speed is increased by 30 feet.",
+        "Dragon Errata: You can cast Gust of Wind once per day (Dragon Save DC). Its area increases by 10 ft length and 5 ft width for every age category."
+      ]
+    },
+    {
+      "name": "Draconic Instinct: Cunning",
+      "source": "Dragonflight",
+      "featureType": [
+        "DI"
+      ],
+      "entries": [
+        "While not wearing armor, your AC is 13 + Dexterity modifier, and your speed is calculated as though you were one size category larger. Your natural weapons are finesse weapons, you are proficient in Dexterity saving throws, and your Dragon Save DC uses Dexterity."
+      ]
+    },
+    {
+      "name": "Draconic Instinct: Power",
+      "source": "Dragonflight",
+      "featureType": [
+        "DI"
+      ],
+      "entries": [
+        "Your natural weapon attacks deal damage and have reach as though you were one size category larger. Your carrying capacity is doubled, and your Dragon Save DC uses Strength."
+      ]
+    },
+    {
+      "name": "Draconic Instinct: Survival",
+      "source": "Dragonflight",
+      "featureType": [
+        "DI"
+      ],
+      "entries": [
+        "Your hit point maximum increases by 2, and increases by an additional 2 HP whenever you gain a level. You recover all your Hit Dice when you finish a long rest instead of half, and your Dragon Save DC uses Constitution."
+      ]
+    },
+    {
+      "name": "Age Category: Wyrmling",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "1st-level Dragon. Natural Armor 17, Ability Cap 21, Blindsight 10 ft., Darkvision 60 ft. Age Restricted: cannot advance to 7th level until reaching Young age (6th level + 10,000 gp hoard + 1 year sleep)."
+      ]
+    },
+    {
+      "name": "Age Category: Young",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "7th-level Dragon. +1 to four ability scores by 2, Ability Cap 25, Natural Armor 18, Blindsight 30 ft., Darkvision 120 ft. Age Restricted: cannot advance to 13th level until reaching Adult age (12th level + 80,000 gp hoard + 10 years sleep)."
+      ]
+    },
+    {
+      "name": "Age Category: Adult",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "13th-level Dragon. Increase four ability scores by 1, Ability Cap 28, Natural Armor 19, Frightful Presence, and Legendary Dragon (solo/NPC) or Dragonflight Founding (group). Age Restricted: cannot advance to 19th level until reaching Ancient age (18th level + 1,000,000 gp hoard + 100 years sleep)."
+      ]
+    },
+    {
+      "name": "Age Category: Ancient",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "19th-level Dragon. Increase three ability scores by 2, Ability Cap 30, Natural Armor 21, Expanded Legendary Actions / Expanded Dragonflight Formations."
+      ]
+    },
+    {
+      "name": "Age Category: Great Wyrm",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "21st-level Epic Dragon. Ability Cap 40, Timeless, Draconic Superiority (Epic Advantage/Disadvantage), Mythic Resistance, Immensity (31+ CON)."
+      ]
+    },
+    {
+      "name": "Hoard",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Your hoard is essential to your growth and health. Track coins, valuables, and magic items (Common 20 gp, Uncommon 250 gp, Rare 2,500 gp, Very Rare 30,000 gp, Legendary 500,000 gp)."
+      ]
+    },
+    {
+      "name": "Multiattack",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "4th Level: 1 Bite or Tail + 1 Claw.",
+        "9th Level: 1 Bite or Tail + 2 Claw.",
+        "14th Level: 1 Bite + 2 Claw + 1 Tail."
+      ]
+    },
+    {
+      "name": "Frightful Presence",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Forgo one attack during Attack action: each creature of your choice within 120 ft. must succeed on a Wisdom save (DC @dragon.dc) or be frightened for 1 minute."
+      ]
+    },
+    {
+      "name": "Arcane Learning",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Arcanist paradigm"
+        }
+      ],
+      "entries": [
+        "Dragon Errata: Learn spells from scrolls (consumes scroll) and spellbooks (1 day per spell level). You can memorize up to 1 + Int modifier spells this way."
+      ]
+    },
+    {
+      "name": "Ambush Master",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Dexterity 21+"
+        }
+      ],
+      "entries": [
+        "Remain hidden until end of turn or action when moving; benefit from cover as though one size category smaller."
+      ]
+    },
+    {
+      "name": "Blessing of the Platinum King",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "17th level; metallic dragon"
+        }
+      ],
+      "entries": [
+        "Critical hits against you become normal hits; add force to your energy type(s); your children inherit this feat."
+      ]
+    },
+    {
+      "name": "Blood of the Dragonqueen",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "17th level; chromatic dragon"
+        }
+      ],
+      "entries": [
+        "Grow an additional head; use breath weapon twice before recharge (recharges 1 use per 5-6); unleash a second breath weapon as part of the same action."
+      ]
+    },
+    {
+      "name": "Chameleon Scales",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Bonus action: lightly obscured while stationary. Action: invisible while stationary. Change scale colors freely."
+      ]
+    },
+    {
+      "name": "Channel Breath",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Channel your breath weapon for up to 1 minute (using your action each turn), reorienting as you move. Recharges on a long rest."
+      ]
+    },
+    {
+      "name": "Deadly Toxins",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Poison energy type"
+        }
+      ],
+      "entries": [
+        "Deal direct HP loss instead of poison damage (bypassing resistances/immunities); creatures immune to poisoned condition instead have advantage on saves against yours."
+      ]
+    },
+    {
+      "name": "Demolisher",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Huge size or larger"
+        }
+      ],
+      "entries": [
+        "Spend 20 ft. of movement (no action) to deal 20 bludgeoning damage to a structure or unattended object within 5 ft."
+      ]
+    },
+    {
+      "name": "Divine Attunement",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Arcanist paradigm"
+        }
+      ],
+      "entries": [
+        "Spellcasting ability becomes Wisdom; learn/replace Arcanist spells from Cleric or Druid spell lists; know Wisdom modifier bonus spells."
+      ]
+    },
+    {
+      "name": "Dracolichdom",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Adult+; evil alignment"
+        }
+      ],
+      "entries": [
+        "Apply dracolich template; advance age by consuming a dragon soul via 1-hour ritual instead of slumbering; add necrotic to your energy type(s)."
+      ]
+    },
+    {
+      "name": "Draconic Wanderer",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "+10 ft. walking speed, ignore nonmagical difficult terrain, gain burrowing, climbing, or swimming speed equal to walking speed."
+      ]
+    },
+    {
+      "name": "Dragon Armor",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Proficiency with Dragon Mail (Light, Medium, Heavy, Super Heavy)."
+      ]
+    },
+    {
+      "name": "Dragonsong",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Proficiency in Performance. Action: sing magical dragonsong (300 ft. radius, Cha save vs @dragon.dc) cursing non-dragons to take psychic damage equal to your level whenever they attack or cast a spell (bonus action each turn to sustain)."
+      ]
+    },
+    {
+      "name": "Extraordinary Talents",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Gain proficiency (or expertise if already proficient) in three skills other than Perception or Performance."
+      ]
+    },
+    {
+      "name": "Heavy Hitter",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Strength 25+"
+        }
+      ],
+      "entries": [
+        "Roll natural weapon critical hit dice three times instead of twice."
+      ]
+    },
+    {
+      "name": "Hybrid Physiology",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Adult+"
+        }
+      ],
+      "entries": [
+        "Manifest physical traits, skill proficiencies, energy type, breath weapon, and family trait of another dragon species (or +2 to a non-highest ability if same family)."
+      ]
+    },
+    {
+      "name": "Keeled Scales",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "After a long rest, gain temporary HP equal to 10 x Constitution modifier."
+      ]
+    },
+    {
+      "name": "Large and in Charge",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Large size+"
+        }
+      ],
+      "entries": [
+        "Advantage on melee attacks against smaller creatures; cannot be pushed, pulled, or teleported against your will by smaller creatures."
+      ]
+    },
+    {
+      "name": "Legendary Leader",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Imperator paradigm; 12th level"
+        }
+      ],
+      "entries": [
+        "Reaction: allow ally within 120 ft. to reroll a failed save. Allies within 120 ft. can use your proficiency bonus instead of their own."
+      ]
+    },
+    {
+      "name": "Mighty Roar",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Knight paradigm"
+        }
+      ],
+      "entries": [
+        "Forgo a Bite attack to utter a deafening roar at one creature within 120 ft. (Con save vs @dragon.dc or permanently deafened and stunned until start of its next turn)."
+      ]
+    },
+    {
+      "name": "Monstrous Regeneration",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Constitution 21+"
+        }
+      ],
+      "entries": [
+        "At the start of each turn, regain HP equal to your Constitution modifier (suppressed 24h if reduced to 0 HP). Regrow severed limbs on long rest."
+      ]
+    },
+    {
+      "name": "Ruby Facet",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "17th level; gem dragon"
+        }
+      ],
+      "entries": [
+        "Become a Ruby Dragon: prismatic energy type, resistance to acid/cold/fire/force/lightning/necrotic/poison/thunder, and 120-ft. radius psionic sphere secondary breath weapon."
+      ]
+    },
+    {
+      "name": "Sharp and Pointy",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Creatures have disadvantage on Strength checks against you; Reaction when hit in melee to deal half damage taken back to attacker."
+      ]
+    },
+    {
+      "name": "Slithering Coils",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Dexterity 21+"
+        }
+      ],
+      "entries": [
+        "Walking speed does not provoke opportunity attacks; move through spaces up to 2 sizes smaller; Tail hit can grapple & restrain (no action)."
+      ]
+    },
+    {
+      "name": "Small but Fierce",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "prerequisite": [
+        {
+          "other": "Medium size or smaller"
+        }
+      ],
+      "entries": [
+        "Advantage on attacks vs larger creatures; Reaction to halve damage from larger creature's attack; size no longer increases from Constitution."
+      ]
+    },
+    {
+      "name": "Specialized Senses",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Double darkvision and blindsight ranges; double proficiency bonus on Perception; gain Avarice (120 ft.), Predatory Instincts (60 ft.), or Scent (1,000 ft.)."
+      ]
+    },
+    {
+      "name": "Venomous Anatomy",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Immune to poisoned condition; piercing natural weapon hits can inject venom (Con save vs @dragon.dc or poisoned 1 hour)."
+      ]
+    },
+    {
+      "name": "Formation: Arcane Blessing",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Roll 1d4 and add to spell attack or spell save DC once per round."
+      ]
+    },
+    {
+      "name": "Formation: Brilliant Strategies",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Dragonflight can use a bonus action for Help, Search, or Use Object."
+      ]
+    },
+    {
+      "name": "Formation: Coordinated Movements",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: When one member moves, others within 120 ft. can use a reaction to move half speed toward them."
+      ]
+    },
+    {
+      "name": "Formation: Enduring Life",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: When a member would be killed, instead petrifies into diamond (immune to all but force) for 24h then revives at 1 HP (1/month)."
+      ]
+    },
+    {
+      "name": "Formation: Energy Storm",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Energy damage dice rolls of 1 or 2 count as 3."
+      ]
+    },
+    {
+      "name": "Formation: Furious Assault",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Whenever a member takes the Attack action, they make one additional Claw attack."
+      ]
+    },
+    {
+      "name": "Formation: Inspired Spirits",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Once per round per member, grant self advantage on an attack roll or ability check before result is known."
+      ]
+    },
+    {
+      "name": "Formation: Rip and Tear",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Reduce target to 0 HP with weapon attack to tear it to ruins."
+      ]
+    },
+    {
+      "name": "Formation: Scaled Bulwark",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Reduce weapon attack damage taken by 10 (minimum 1)."
+      ]
+    },
+    {
+      "name": "Formation: Vengeful Fangs",
+      "source": "Dragonflight",
+      "featureType": [
+        "DF"
+      ],
+      "entries": [
+        "Dragonflight Formation: Critical hits against a member provoke an opportunity attack from that member."
       ]
     }
   ],
@@ -3162,6 +3877,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "Ends all non-Epic spells and one Tier 1 Epic spell on target (or ability check DC 24/28 for Tier 2/3)."
@@ -3195,6 +3925,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "Melee spell attack: target loses HP instead of regaining HP for 1 min (up to 200 HP, +100 per tier)."
@@ -3228,6 +3973,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "Touch corpse dead"
@@ -3261,6 +4021,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "20-ft. radius CON save or 10d10 cold damage (+10d10/tier) and Frozen condition (ice AC 15, 100 HP)."
@@ -3294,6 +4069,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "100-ft. line (30 ft. wide, 50 ft. deep): DEX save or fall in and be trapped underground."
@@ -3327,6 +4117,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "60-ft. radius CON save or 20d6 thunder damage (+20d6 if enclosed) and blinded & deafened until healed."
@@ -3365,6 +4170,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 1 Epic Spell (Cost: 19 Spell Points)",
         "90x30x5 ft. acid wall: CON save or 12d8 acid damage (double if fail by 5+)."
@@ -3403,6 +4223,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "Ten 10-ft. lava cubes: CON save or 20d8 fire (+2d8/turn, max 40d8) and incapacitated. Permanent if concentrated full minute."
@@ -3441,6 +4276,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "Curse creature: must offer 2 different action types each turn and you choose which it takes (2 WIS saves to end)."
@@ -3479,6 +4329,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "120-ft. cube INT save or trapped in impossible corridors, unable to leave space."
@@ -3516,6 +4381,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "Bonus action each turn: STR save or move Gargantuan or smaller creature 120 ft. and restrain."
@@ -3554,6 +4434,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "Summon Huge Megalith (AC 23, 230 HP); transfers half damage you take within 90 ft. to it."
@@ -3587,6 +4482,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "Four 15-ft. cubes (AC 20, 400 HP): DEX save or encased and suffocating."
@@ -3625,6 +4535,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 2 Epic Spell (Cost: 26 Spell Points)",
         "Rain 2 Colored Globes/turn (Red 120 fire, Orange 80 acid, Yellow 40 lightning+stun, Green 80 poison, Blue 80 cold+0 speed, Indigo petrify, Violet slow)."
@@ -3663,6 +4588,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 3 Epic Spell (Cost: 34 Spell Points)",
         "300-ft. tall, 30-ft. radius: bypasses poison resistance/immunity; apply Delphinium (40d8), Gloriosa (20d8+incap), Hydrangea (10d8-1d10), or Nightshade (12d8+0 speed)."
@@ -3696,6 +4636,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 3 Epic Spell (Cost: 34 Spell Points)",
         "500x15 ft. line DEX save or 50d8 fire damage + coated in lava (10d8 fire/turn)."
@@ -3734,6 +4689,21 @@
           "concentration": true
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 3 Epic Spell (Cost: 34 Spell Points)",
         "Conjure 8 watery tentacles (AC 18, 200 HP, 50-ft. reach, 6d6 bludgeoning + grapple/fling 12d6)."
@@ -3767,6 +4737,21 @@
           "type": "instant"
         }
       ],
+      "classes": {
+        "fromSubclass": [
+          {
+            "class": {
+              "name": "Dragon",
+              "source": "Dragonflight"
+            },
+            "subclass": {
+              "name": "Arcanist",
+              "shortName": "Arcanist",
+              "source": "Dragonflight"
+            }
+          }
+        ]
+      },
       "entries": [
         "Tier 3 Epic Spell (Cost: 34 Spell Points)",
         "Touch 50-ft. cube object/magic item to permanently transmute it (artifacts require DC 40 save or arcane damage equal to max HP)."

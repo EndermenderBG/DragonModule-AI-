@@ -65,6 +65,23 @@ function build5etoolsJson() {
       skills: [{ choose: { from: ["arcana", "athletics", "deception", "history", "insight", "intimidation", "investigation", "nature", "perception", "persuasion", "stealth"], count: 1 } }]
     },
     subclassTitle: "Dragon Paradigm",
+    optionalfeatureProgression: [
+      {
+        name: "Draconic Instinct",
+        featureType: ["DI"],
+        progression: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        name: "Dragon Body Type",
+        featureType: ["DBT"],
+        progression: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      {
+        name: "Dragon Feat",
+        featureType: ["DF"],
+        progression: [0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4]
+      }
+    ],
     classFeatures: [
       `Age Category: Wyrmling|Dragon|${SOURCE_CODE}|1`,
       `Draconic Instinct|Dragon|${SOURCE_CODE}|1`,
@@ -120,6 +137,10 @@ function build5etoolsJson() {
       classSource: SOURCE_CODE,
       spellcastingAbility: "cha",
       casterProgression: "full",
+      subclassSpells: [
+        { className: "Sorcerer", classSource: "PHB" },
+        { className: "Sorcerer", classSource: "XPHB" }
+      ],
       subclassFeatures: [
         `Arcanist|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|2`,
         `Spellflurry|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|6`,
@@ -164,7 +185,7 @@ function build5etoolsJson() {
     { name: "Dragon Body Type", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 1, entries: ["Choose Wyrm, Land Drake, Wind Serpent, or Wyvern."] },
     { name: "Hoard", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 1, entries: ["Maintain your treasure hoard to advance age categories (10,000 gp Young, 80,000 gp Adult, 1,000,000 gp Ancient)."] },
     { name: "Dragon Paradigm", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 2, entries: ["Choose Arcanist, Knight, or Imperator."] },
-    { name: "Ability Score Improvement", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 3, entries: ["Increase ability scores up to your Age Category maximum."] },
+    { name: "Ability Score Improvement", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 3, entries: ["When you reach 3rd level, and again at 8th, 11th, 15th, and 18th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1, up to your Age Category maximum."] },
     { name: "Multiattack", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 4, entries: ["Make 1 Bite/Tail + 1 Claw (2 Claw at 9th; 1 Bite + 2 Claw + 1 Tail at 14th)."] },
     { name: "Dragon Feat", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 5, entries: ["Choose a Dragon Feat for which you meet the prerequisites."] },
     { name: "Dragon Paradigm Feature", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, level: 6, entries: ["Gain your Dragon Paradigm feature."] },
@@ -251,7 +272,23 @@ function build5etoolsJson() {
     { name: "Dragon Sovereign", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Imperator", subclassSource: SOURCE_CODE, level: 20, entries: ["Use INT saves for WIS/CHA; roll 3d20 with advantage."] }
   ];
 
-  // 3. Feats (Dragon Feats, Body Types, Instincts, Wisdoms, Shen's Arts)
+  // 3. Feats & Optional Features (Dragon Feats, Body Types, Instincts, Wisdoms, Shen's Arts)
+  const toOptType = (f) => {
+    const n = f.name.toLowerCase();
+    if (n.includes("instinct")) return "DI";
+    if (n.includes("body type")) return "DBT";
+    return "DF";
+  };
+  const optionalfeature = featureItems
+    .filter((i) => i.type === "feat")
+    .map((f) => ({
+      name: f.name,
+      source: SOURCE_CODE,
+      featureType: [toOptType(f)],
+      prerequisite: f.system.requirements ? [{ other: f.system.requirements }] : undefined,
+      entries: toEntries(f.system.description.value)
+    }));
+
   const feat = [
     ...featureItems.filter((i) => i.type === "feat"),
     ...voiceItems,
@@ -313,6 +350,14 @@ function build5etoolsJson() {
       range: { type: "point", distance: { type: "feet", amount: sp.system.range?.value || 120 } },
       components: { v: true, s: true, m: sp.system.materials?.value || undefined },
       duration: [durObj],
+      classes: {
+        fromSubclass: [
+          {
+            class: { name: "Dragon", source: SOURCE_CODE },
+            subclass: { name: "Arcanist", shortName: "Arcanist", source: SOURCE_CODE }
+          }
+        ]
+      },
       entries: toEntries(sp.system.description.value)
     };
   });
@@ -328,6 +373,11 @@ function build5etoolsJson() {
           convertedBy: ["dragon-module"]
         }
       ],
+      optionalFeatureTypes: {
+        DI: "Draconic Instinct",
+        DBT: "Dragon Body Type",
+        DF: "Dragon Feat"
+      },
       dateAdded: 1700000000,
       dateLastModified: Math.floor(Date.now() / 1000)
     },
@@ -336,6 +386,7 @@ function build5etoolsJson() {
     subclass,
     classFeature,
     subclassFeature,
+    optionalfeature,
     feat,
     item,
     spell
