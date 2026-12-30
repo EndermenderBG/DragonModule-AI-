@@ -42,6 +42,7 @@ function build5etoolsJson() {
     return {
       name: sp.name,
       source: SOURCE_CODE,
+      creatureTypes: ["dragon"],
       size: ["M"],
       speed: { walk: 30, fly: 60 },
       darkvision: 60,
@@ -56,7 +57,8 @@ function build5etoolsJson() {
   const dragonClass = {
     name: "Dragon",
     source: SOURCE_CODE,
-    hd: { number: 2, faces: 12 },
+    hd: { number: 1, faces: 12 },
+    primaryAbility: [{ con: true }, { str: true }, { dex: true }, { cha: true }],
     proficiency: ["con", "wis", "cha"],
     startingProficiencies: {
       weapons: ["natural weapons (bite, claw, tail)"],
@@ -93,7 +95,7 @@ function build5etoolsJson() {
   const greatWyrmClass = {
     name: "Great Wyrm",
     source: SOURCE_CODE,
-    hd: { number: 10, faces: 12 },
+    hd: { number: 1, faces: 12 },
     proficiency: [],
     classFeatures: [
       `Age Category: Great Wyrm|Great Wyrm|${SOURCE_CODE}|1`,
@@ -119,7 +121,7 @@ function build5etoolsJson() {
       spellcastingAbility: "cha",
       casterProgression: "full",
       subclassFeatures: [
-        `Draconic Magic & Arcane Jaws|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|2`,
+        `Arcanist|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|2`,
         `Spellflurry|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|6`,
         `Mystical Heritage|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|10`,
         `Spellbreath Weapon|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|16`,
@@ -133,7 +135,7 @@ function build5etoolsJson() {
       className: "Dragon",
       classSource: SOURCE_CODE,
       subclassFeatures: [
-        `Primal Fury & Honor the Code|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|2`,
+        `Knight|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|2`,
         `Knightly Arts|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|6`,
         `Advanced Techniques|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|10`,
         `Conquering Power|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|16`,
@@ -147,7 +149,7 @@ function build5etoolsJson() {
       className: "Dragon",
       classSource: SOURCE_CODE,
       subclassFeatures: [
-        `Tactical Genius & Plan of Attack|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|2`,
+        `Imperator|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|2`,
         `Draconic Brilliance|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|6`,
         `Dragonsworn Servant|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|10`,
         `Supernatural Presence|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|16`,
@@ -193,17 +195,56 @@ function build5etoolsJson() {
   ];
 
   const subclassFeature = [
-    { name: "Draconic Magic & Arcane Jaws", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Arcanist", subclassSource: SOURCE_CODE, level: 2, entries: ["Cast Arcanist spells using Spell Points; spend SP on Bite hits for +1d6 per 2 SP."] },
+    {
+      name: "Arcanist",
+      source: SOURCE_CODE,
+      className: "Dragon",
+      classSource: SOURCE_CODE,
+      subclassShortName: "Arcanist",
+      subclassSource: SOURCE_CODE,
+      level: 2,
+      entries: [
+        "Arcanist Dragons weave innate draconic sorcery through Spell Points.",
+        { type: "refSubclassFeature", subclassFeature: `Draconic Magic & Arcane Jaws|Dragon|${SOURCE_CODE}|Arcanist|${SOURCE_CODE}|2` }
+      ]
+    },
+    { name: "Draconic Magic & Arcane Jaws", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Arcanist", subclassSource: SOURCE_CODE, level: 2, header: 1, entries: ["Cast Arcanist spells using Spell Points; spend SP on Bite hits for +1d6 per 2 SP."] },
     { name: "Spellflurry", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Arcanist", subclassSource: SOURCE_CODE, level: 6, entries: ["Bonus action + 3 SP to cast a cantrip after casting an action spell."] },
     { name: "Mystical Heritage", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Arcanist", subclassSource: SOURCE_CODE, level: 10, entries: ["Gain Change Shape and Beguiling Presence, Magical Senses, or Mysterious Stranger."] },
     { name: "Spellbreath Weapon", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Arcanist", subclassSource: SOURCE_CODE, level: 16, entries: ["Combine breath weapon with an instantaneous AoE spell."] },
     { name: "High Arcanist", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Arcanist", subclassSource: SOURCE_CODE, level: 20, entries: ["Use Spell Save DC for Dragon Save DC; advantage on saves vs spells & resistance to spell damage."] },
-    { name: "Primal Fury & Honor the Code", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Knight", subclassSource: SOURCE_CODE, level: 2, entries: ["Enter Primal Fury as a bonus action; choose Code of the Predator, Shaper, or Sentinel."] },
+    {
+      name: "Knight",
+      source: SOURCE_CODE,
+      className: "Dragon",
+      classSource: SOURCE_CODE,
+      subclassShortName: "Knight",
+      subclassSource: SOURCE_CODE,
+      level: 2,
+      entries: [
+        "Dragon Knights channel Primal Fury and swear a Draconic Code.",
+        { type: "refSubclassFeature", subclassFeature: `Primal Fury & Honor the Code|Dragon|${SOURCE_CODE}|Knight|${SOURCE_CODE}|2` }
+      ]
+    },
+    { name: "Primal Fury & Honor the Code", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Knight", subclassSource: SOURCE_CODE, level: 2, header: 1, entries: ["Enter Primal Fury as a bonus action; choose Code of the Predator, Shaper, or Sentinel."] },
     { name: "Knightly Arts", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Knight", subclassSource: SOURCE_CODE, level: 6, entries: ["Advance your chosen Draconic Code."] },
     { name: "Advanced Techniques", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Knight", subclassSource: SOURCE_CODE, level: 10, entries: ["Advance your chosen Draconic Code."] },
     { name: "Conquering Power", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Knight", subclassSource: SOURCE_CODE, level: 16, entries: ["Advance your chosen Draconic Code."] },
     { name: "Dragonaut", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Knight", subclassSource: SOURCE_CODE, level: 20, entries: ["Maximize natural weapon damage during Primal Fury."] },
-    { name: "Tactical Genius & Plan of Attack", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Imperator", subclassSource: SOURCE_CODE, level: 2, entries: ["Use INT for social skills; Bonus action Disengage/Hide; Plan of Attack deals +d10s (Imperator) or +d8s (Allies)."] },
+    {
+      name: "Imperator",
+      source: SOURCE_CODE,
+      className: "Dragon",
+      classSource: SOURCE_CODE,
+      subclassShortName: "Imperator",
+      subclassSource: SOURCE_CODE,
+      level: 2,
+      entries: [
+        "Imperators command the battlefield with Tactical Genius and Plan of Attack.",
+        { type: "refSubclassFeature", subclassFeature: `Tactical Genius & Plan of Attack|Dragon|${SOURCE_CODE}|Imperator|${SOURCE_CODE}|2` }
+      ]
+    },
+    { name: "Tactical Genius & Plan of Attack", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Imperator", subclassSource: SOURCE_CODE, level: 2, header: 1, entries: ["Use INT for social skills; Bonus action Disengage/Hide; Plan of Attack deals +d10s (Imperator) or +d8s (Allies)."] },
     { name: "Draconic Brilliance", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Imperator", subclassSource: SOURCE_CODE, level: 6, entries: ["INT save proficiency, advantage on INT checks, 3 INT/WIS/CHA skill proficiencies/expertise."] },
     { name: "Dragonsworn Servant", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Imperator", subclassSource: SOURCE_CODE, level: 10, entries: ["Attract a loyal Dragonsworn bodyguard."] },
     { name: "Supernatural Presence", source: SOURCE_CODE, className: "Dragon", classSource: SOURCE_CODE, subclassShortName: "Imperator", subclassSource: SOURCE_CODE, level: 16, entries: ["Choose Challenging, Inspiring, Majestic, or Superior Presence."] },

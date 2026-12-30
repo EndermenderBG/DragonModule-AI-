@@ -15,12 +15,15 @@
       }
     ],
     "dateAdded": 1700000000,
-    "dateLastModified": 1798636394
+    "dateLastModified": 1798638358
   },
   "race": [
     {
       "name": "Black Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -58,6 +61,9 @@
     {
       "name": "Blue Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -95,6 +101,9 @@
     {
       "name": "Brown Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -130,6 +139,9 @@
     {
       "name": "Green Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -167,6 +179,9 @@
     {
       "name": "Orange Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -205,6 +220,9 @@
     {
       "name": "Purple Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -243,6 +261,9 @@
     {
       "name": "Red Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -280,6 +301,9 @@
     {
       "name": "White Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -317,6 +341,9 @@
     {
       "name": "Yellow Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -355,6 +382,9 @@
     {
       "name": "Adamantine Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -393,6 +423,9 @@
     {
       "name": "Brass Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -430,6 +463,9 @@
     {
       "name": "Bronze Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -467,6 +503,9 @@
     {
       "name": "Copper Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -504,6 +543,9 @@
     {
       "name": "Gold Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -541,6 +583,9 @@
     {
       "name": "Quicksilver Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -578,6 +623,9 @@
     {
       "name": "Silver Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -615,6 +663,9 @@
     {
       "name": "Steel Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -652,6 +703,9 @@
     {
       "name": "Amethyst Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -689,6 +743,9 @@
     {
       "name": "Crystal Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -726,6 +783,9 @@
     {
       "name": "Emerald Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -763,6 +823,9 @@
     {
       "name": "Obsidian Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -801,6 +864,9 @@
     {
       "name": "Sapphire Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -838,6 +904,9 @@
     {
       "name": "Topaz Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -876,6 +945,9 @@
     {
       "name": "Carnation Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -911,6 +983,9 @@
     {
       "name": "Lily Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -946,6 +1021,9 @@
     {
       "name": "Lotus Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -981,6 +1059,9 @@
     {
       "name": "Paradise Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1016,6 +1097,9 @@
     {
       "name": "Rose Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1051,6 +1135,9 @@
     {
       "name": "Sun Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1086,6 +1173,9 @@
     {
       "name": "Dracolithid (Brain-Eater Dragon)",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1124,6 +1214,9 @@
     {
       "name": "Feral Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1162,6 +1255,9 @@
     {
       "name": "Imperial Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1200,6 +1296,9 @@
     {
       "name": "Song Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1238,6 +1337,9 @@
     {
       "name": "Wyld Dragon",
       "source": "Dragonflight",
+      "creatureTypes": [
+        "dragon"
+      ],
       "size": [
         "M"
       ],
@@ -1279,9 +1381,23 @@
       "name": "Dragon",
       "source": "Dragonflight",
       "hd": {
-        "number": 2,
+        "number": 1,
         "faces": 12
       },
+      "primaryAbility": [
+        {
+          "con": true
+        },
+        {
+          "str": true
+        },
+        {
+          "dex": true
+        },
+        {
+          "cha": true
+        }
+      ],
       "proficiency": [
         "con",
         "wis",
@@ -1358,7 +1474,7 @@
       "name": "Great Wyrm",
       "source": "Dragonflight",
       "hd": {
-        "number": 10,
+        "number": 1,
         "faces": 12
       },
       "proficiency": [],
@@ -1386,7 +1502,7 @@
       "spellcastingAbility": "cha",
       "casterProgression": "full",
       "subclassFeatures": [
-        "Draconic Magic & Arcane Jaws|Dragon|Dragonflight|Arcanist|Dragonflight|2",
+        "Arcanist|Dragon|Dragonflight|Arcanist|Dragonflight|2",
         "Spellflurry|Dragon|Dragonflight|Arcanist|Dragonflight|6",
         "Mystical Heritage|Dragon|Dragonflight|Arcanist|Dragonflight|10",
         "Spellbreath Weapon|Dragon|Dragonflight|Arcanist|Dragonflight|16",
@@ -1400,7 +1516,7 @@
       "className": "Dragon",
       "classSource": "Dragonflight",
       "subclassFeatures": [
-        "Primal Fury & Honor the Code|Dragon|Dragonflight|Knight|Dragonflight|2",
+        "Knight|Dragon|Dragonflight|Knight|Dragonflight|2",
         "Knightly Arts|Dragon|Dragonflight|Knight|Dragonflight|6",
         "Advanced Techniques|Dragon|Dragonflight|Knight|Dragonflight|10",
         "Conquering Power|Dragon|Dragonflight|Knight|Dragonflight|16",
@@ -1414,7 +1530,7 @@
       "className": "Dragon",
       "classSource": "Dragonflight",
       "subclassFeatures": [
-        "Tactical Genius & Plan of Attack|Dragon|Dragonflight|Imperator|Dragonflight|2",
+        "Imperator|Dragon|Dragonflight|Imperator|Dragonflight|2",
         "Draconic Brilliance|Dragon|Dragonflight|Imperator|Dragonflight|6",
         "Dragonsworn Servant|Dragon|Dragonflight|Imperator|Dragonflight|10",
         "Supernatural Presence|Dragon|Dragonflight|Imperator|Dragonflight|16",
@@ -1756,6 +1872,22 @@
   ],
   "subclassFeature": [
     {
+      "name": "Arcanist",
+      "source": "Dragonflight",
+      "className": "Dragon",
+      "classSource": "Dragonflight",
+      "subclassShortName": "Arcanist",
+      "subclassSource": "Dragonflight",
+      "level": 2,
+      "entries": [
+        "Arcanist Dragons weave innate draconic sorcery through Spell Points.",
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Draconic Magic & Arcane Jaws|Dragon|Dragonflight|Arcanist|Dragonflight|2"
+        }
+      ]
+    },
+    {
       "name": "Draconic Magic & Arcane Jaws",
       "source": "Dragonflight",
       "className": "Dragon",
@@ -1763,6 +1895,7 @@
       "subclassShortName": "Arcanist",
       "subclassSource": "Dragonflight",
       "level": 2,
+      "header": 1,
       "entries": [
         "Cast Arcanist spells using Spell Points; spend SP on Bite hits for +1d6 per 2 SP."
       ]
@@ -1816,6 +1949,22 @@
       ]
     },
     {
+      "name": "Knight",
+      "source": "Dragonflight",
+      "className": "Dragon",
+      "classSource": "Dragonflight",
+      "subclassShortName": "Knight",
+      "subclassSource": "Dragonflight",
+      "level": 2,
+      "entries": [
+        "Dragon Knights channel Primal Fury and swear a Draconic Code.",
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Primal Fury & Honor the Code|Dragon|Dragonflight|Knight|Dragonflight|2"
+        }
+      ]
+    },
+    {
       "name": "Primal Fury & Honor the Code",
       "source": "Dragonflight",
       "className": "Dragon",
@@ -1823,6 +1972,7 @@
       "subclassShortName": "Knight",
       "subclassSource": "Dragonflight",
       "level": 2,
+      "header": 1,
       "entries": [
         "Enter Primal Fury as a bonus action; choose Code of the Predator, Shaper, or Sentinel."
       ]
@@ -1876,6 +2026,22 @@
       ]
     },
     {
+      "name": "Imperator",
+      "source": "Dragonflight",
+      "className": "Dragon",
+      "classSource": "Dragonflight",
+      "subclassShortName": "Imperator",
+      "subclassSource": "Dragonflight",
+      "level": 2,
+      "entries": [
+        "Imperators command the battlefield with Tactical Genius and Plan of Attack.",
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Tactical Genius & Plan of Attack|Dragon|Dragonflight|Imperator|Dragonflight|2"
+        }
+      ]
+    },
+    {
       "name": "Tactical Genius & Plan of Attack",
       "source": "Dragonflight",
       "className": "Dragon",
@@ -1883,6 +2049,7 @@
       "subclassShortName": "Imperator",
       "subclassSource": "Dragonflight",
       "level": 2,
+      "header": 1,
       "entries": [
         "Use INT for social skills; Bonus action Disengage/Hide; Plan of Attack deals +d10s (Imperator) or +d8s (Allies)."
       ]
